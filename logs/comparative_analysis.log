@@ -1,0 +1,33 @@
+2025-10-07 12:55:17,941 - ERROR - test_configs.json not found
+2025-10-07 12:55:17,942 - INFO - Starting hierarchical comparative analysis...
+2025-10-07 12:55:17,942 - INFO - Level 1: Analyzing Original vs Synthetic...
+2025-10-07 12:55:18,142 - WARNING - Feature file not found: results\features\S-18\prosodic_features_with_duration.csv
+2025-10-07 12:55:18,144 - WARNING - Feature file not found: results\features\S-19\prosodic_features_with_duration.csv
+2025-10-07 12:55:18,145 - WARNING - Feature file not found: results\features\S-20\prosodic_features_with_duration.csv
+2025-10-07 12:55:18,145 - WARNING - Feature file not found: results\features\S-21\prosodic_features_with_duration.csv
+2025-10-07 12:55:18,149 - WARNING - Feature file not found: results\features\S-22\prosodic_features_with_duration.csv
+2025-10-07 12:55:18,150 - WARNING - Feature file not found: results\features\S-23\prosodic_features_with_duration.csv
+2025-10-07 12:55:18,374 - WARNING - Feature file not found: results\features\S-18\voice_quality_features_with_duration.csv
+2025-10-07 12:55:18,375 - WARNING - Feature file not found: results\features\S-19\voice_quality_features_with_duration.csv
+2025-10-07 12:55:18,376 - WARNING - Feature file not found: results\features\S-20\voice_quality_features_with_duration.csv
+2025-10-07 12:55:18,376 - WARNING - Feature file not found: results\features\S-21\voice_quality_features_with_duration.csv
+2025-10-07 12:55:18,377 - WARNING - Feature file not found: results\features\S-22\voice_quality_features_with_duration.csv
+2025-10-07 12:55:18,377 - WARNING - Feature file not found: results\features\S-23\voice_quality_features_with_duration.csv
+2025-10-07 12:55:18,621 - WARNING - Feature file not found: results\features\S-18\spectral_features_with_duration.csv
+2025-10-07 12:55:18,622 - WARNING - Feature file not found: results\features\S-19\spectral_features_with_duration.csv
+2025-10-07 12:55:18,622 - WARNING - Feature file not found: results\features\S-20\spectral_features_with_duration.csv
+2025-10-07 12:55:18,623 - WARNING - Feature file not found: results\features\S-21\spectral_features_with_duration.csv
+2025-10-07 12:55:18,624 - WARNING - Feature file not found: results\features\S-22\spectral_features_with_duration.csv
+2025-10-07 12:55:18,624 - WARNING - Feature file not found: results\features\S-23\spectral_features_with_duration.csv
+2025-10-07 12:55:18,883 - WARNING - Feature file not found: results\features\S-18\formant_features_with_duration.csv
+2025-10-07 12:55:18,884 - WARNING - Feature file not found: results\features\S-19\formant_features_with_duration.csv
+2025-10-07 12:55:18,884 - WARNING - Feature file not found: results\features\S-20\formant_features_with_duration.csv
+2025-10-07 12:55:18,885 - WARNING - Feature file not found: results\features\S-21\formant_features_with_duration.csv
+2025-10-07 12:55:18,886 - WARNING - Feature file not found: results\features\S-22\formant_features_with_duration.csv
+2025-10-07 12:55:18,886 - WARNING - Feature file not found: results\features\S-23\formant_features_with_duration.csv
+2025-10-07 12:55:18,914 - INFO - Level 2: Analyzing Language Effects...
+2025-10-07 12:55:18,914 - INFO - Level 3: Analyzing Synthesis Methods...
+2025-10-07 12:55:18,914 - INFO - Level 4: Analyzing Mixture Ratios...
+2025-10-07 12:55:18,915 - INFO - Level 5: Analyzing Emotion Patterns...
+2025-10-07 12:55:18,921 - INFO - Analysis results saved to results\analysis
+2025-10-07 12:55:18,921 - INFO - Comparative analysis completed!

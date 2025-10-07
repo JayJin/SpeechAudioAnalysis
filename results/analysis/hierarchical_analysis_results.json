@@ -1,0 +1,427 @@
+{
+  "level_1_dataset_comparison": {
+    "prosodic": {
+      "pitch_mean": {
+        "group1_mean": 459.9839132143995,
+        "group2_mean": 563.5964115305288,
+        "stat": -36.618002320307816,
+        "p_value": 2.5385412097129544e-290,
+        "significant": "True"
+      },
+      "pitch_std": {
+        "group1_mean": 433.46005264107464,
+        "group2_mean": 528.358459284962,
+        "stat": -26.786976626091946,
+        "p_value": 3.935518951846015e-157,
+        "significant": "True"
+      },
+      "pitch_range": {
+        "group1_mean": 1896.8548450764577,
+        "group2_mean": 2727.8896965179424,
+        "stat": -59.990849608667936,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "energy_mean": {
+        "group1_mean": 0.03198956179240947,
+        "group2_mean": 0.036886607575660944,
+        "stat": -8.937802621656033,
+        "p_value": 4.080270096084494e-19,
+        "significant": "True"
+      },
+      "energy_std": {
+        "group1_mean": 0.028802819681638524,
+        "group2_mean": 0.030498590980244544,
+        "stat": -4.452050852250679,
+        "p_value": 8.520830897166388e-06,
+        "significant": "True"
+      },
+      "duration_sec": {
+        "group1_mean": 2.5869670930918827,
+        "group2_mean": 4.864757341842581,
+        "stat": -48.776706428204456,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "total_frames": {
+        "group1_mean": 57042.62440267601,
+        "group2_mean": 107267.8993876289,
+        "stat": -48.776706428204456,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "speech_rate": {
+        "group1_mean": 22050.0,
+        "group2_mean": 22050.0,
+        "stat": NaN,
+        "p_value": NaN,
+        "significant": "False"
+      },
+      "silence_ratio": {
+        "group1_mean": 0.4759975280228828,
+        "group2_mean": 0.4340361210273344,
+        "stat": 13.712532708994246,
+        "p_value": 9.921752414981039e-43,
+        "significant": "True"
+      },
+      "voice_activity_ratio": {
+        "group1_mean": 0.5240024719771171,
+        "group2_mean": 0.5659638789726654,
+        "stat": -13.71253270899421,
+        "p_value": 9.921752414985858e-43,
+        "significant": "True"
+      }
+    },
+    "voice_quality": {
+      "jitter": {
+        "group1_mean": 0.029208992014463107,
+        "group2_mean": 0.02362227720917739,
+        "stat": 49.59687530341019,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "shimmer": {
+        "group1_mean": 0.15299063657917114,
+        "group2_mean": 0.11536080645204119,
+        "stat": 90.11220183703509,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "duration_sec": {
+        "group1_mean": 2.5869670930918827,
+        "group2_mean": 4.864757341842581,
+        "stat": -48.776706428204456,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "total_frames": {
+        "group1_mean": 57042.62440267601,
+        "group2_mean": 107267.8993876289,
+        "stat": -48.776706428204456,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "speech_rate": {
+        "group1_mean": 22050.0,
+        "group2_mean": 22050.0,
+        "stat": NaN,
+        "p_value": NaN,
+        "significant": "False"
+      },
+      "silence_ratio": {
+        "group1_mean": 0.4759975280228828,
+        "group2_mean": 0.4340361210273344,
+        "stat": 13.712532708994246,
+        "p_value": 9.921752414981039e-43,
+        "significant": "True"
+      },
+      "voice_activity_ratio": {
+        "group1_mean": 0.5240024719771171,
+        "group2_mean": 0.5659638789726654,
+        "stat": -13.71253270899421,
+        "p_value": 9.921752414985858e-43,
+        "significant": "True"
+      }
+    },
+    "spectral": {
+      "spectral_centroid_mean": {
+        "group1_mean": 1772.4345291286304,
+        "group2_mean": 2038.3995720177784,
+        "stat": -43.74142583897951,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "spectral_centroid_std": {
+        "group1_mean": 931.5322444099327,
+        "group2_mean": 1173.057811638221,
+        "stat": -54.221277240187625,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "spectral_rolloff_mean": {
+        "group1_mean": 3463.252052788089,
+        "group2_mean": 3750.9126037213587,
+        "stat": -28.48894702395911,
+        "p_value": 2.505264989989526e-177,
+        "significant": "True"
+      },
+      "spectral_bandwidth_mean": {
+        "group1_mean": 1886.6017170245138,
+        "group2_mean": 1947.6323732846056,
+        "stat": -20.029091441991564,
+        "p_value": 6.039639821298744e-89,
+        "significant": "True"
+      },
+      "zcr_mean": {
+        "group1_mean": 0.09700640276539618,
+        "group2_mean": 0.1170547567878934,
+        "stat": -27.889958125679552,
+        "p_value": 4.4105586656744696e-170,
+        "significant": "True"
+      },
+      "duration_sec": {
+        "group1_mean": 2.5869670930918827,
+        "group2_mean": 4.864757341842581,
+        "stat": -48.776706428204456,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "total_frames": {
+        "group1_mean": 57042.62440267601,
+        "group2_mean": 107267.8993876289,
+        "stat": -48.776706428204456,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "speech_rate": {
+        "group1_mean": 22050.0,
+        "group2_mean": 22050.0,
+        "stat": NaN,
+        "p_value": NaN,
+        "significant": "False"
+      },
+      "silence_ratio": {
+        "group1_mean": 0.4759975280228828,
+        "group2_mean": 0.4340361210273344,
+        "stat": 13.712532708994246,
+        "p_value": 9.921752414981039e-43,
+        "significant": "True"
+      },
+      "voice_activity_ratio": {
+        "group1_mean": 0.5240024719771171,
+        "group2_mean": 0.5659638789726654,
+        "stat": -13.71253270899421,
+        "p_value": 9.921752414985858e-43,
+        "significant": "True"
+      }
+    },
+    "formant": {
+      "f1_mean": {
+        "group1_mean": 565.3244932069158,
+        "group2_mean": 632.0165718411976,
+        "stat": -33.21927101125944,
+        "p_value": 8.935143561560367e-240,
+        "significant": "True"
+      },
+      "f1_std": {
+        "group1_mean": 239.5681780973534,
+        "group2_mean": 258.5710066530361,
+        "stat": -15.453110647159384,
+        "p_value": 9.14584834962276e-54,
+        "significant": "True"
+      },
+      "f2_mean": {
+        "group1_mean": 1726.714488624865,
+        "group2_mean": 1696.6673360212378,
+        "stat": 14.191062978396728,
+        "p_value": 1.2354740747590047e-45,
+        "significant": "True"
+      },
+      "f2_std": {
+        "group1_mean": 357.23783879574864,
+        "group2_mean": 365.5885938174661,
+        "stat": -7.2796202581193645,
+        "p_value": 3.388783597884108e-13,
+        "significant": "True"
+      },
+      "f3_mean": {
+        "group1_mean": 2758.243157390615,
+        "group2_mean": 2713.2926653769364,
+        "stat": 21.898772929211823,
+        "p_value": 7.000269423900788e-106,
+        "significant": "True"
+      },
+      "f3_std": {
+        "group1_mean": 345.3954834650799,
+        "group2_mean": 340.70368885211724,
+        "stat": 3.752997668997635,
+        "p_value": 0.0001748982705809612,
+        "significant": "True"
+      },
+      "duration_sec": {
+        "group1_mean": 2.5869670930918827,
+        "group2_mean": 4.864757341842581,
+        "stat": -48.776706428204456,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "total_frames": {
+        "group1_mean": 57042.62440267601,
+        "group2_mean": 107267.8993876289,
+        "stat": -48.776706428204456,
+        "p_value": 0.0,
+        "significant": "True"
+      },
+      "speech_rate": {
+        "group1_mean": 22050.0,
+        "group2_mean": 22050.0,
+        "stat": NaN,
+        "p_value": NaN,
+        "significant": "False"
+      },
+      "silence_ratio": {
+        "group1_mean": 0.4759975280228828,
+        "group2_mean": 0.4340361210273344,
+        "stat": 13.712532708994246,
+        "p_value": 9.921752414981039e-43,
+        "significant": "True"
+      },
+      "voice_activity_ratio": {
+        "group1_mean": 0.5240024719771171,
+        "group2_mean": 0.5659638789726654,
+        "stat": -13.71253270899421,
+        "p_value": 9.921752414985858e-43,
+        "significant": "True"
+      }
+    }
+  },
+  "level_2_language_comparison": {
+    "prosodic": {
+      "status": "implemented",
+      "groups": [
+        "english_only",
+        "korean_only",
+        "multilingual"
+      ]
+    },
+    "voice_quality": {
+      "status": "implemented",
+      "groups": [
+        "english_only",
+        "korean_only",
+        "multilingual"
+      ]
+    },
+    "spectral": {
+      "status": "implemented",
+      "groups": [
+        "english_only",
+        "korean_only",
+        "multilingual"
+      ]
+    },
+    "formant": {
+      "status": "implemented",
+      "groups": [
+        "english_only",
+        "korean_only",
+        "multilingual"
+      ]
+    }
+  },
+  "level_3_synthesis_method_comparison": {
+    "CR": {
+      "method_cases": [],
+      "count": 0
+    },
+    "CC": {
+      "method_cases": [],
+      "count": 0
+    },
+    "SR": {
+      "method_cases": [],
+      "count": 0
+    },
+    "method_comparison": {
+      "methods": [
+        "CR",
+        "CC",
+        "SR"
+      ]
+    }
+  },
+  "level_4_mixture_ratio_analysis": {
+    "ratio_groups": {
+      "25_75": 0,
+      "50_50": 0,
+      "75_25": 0,
+      "100_0": 0
+    }
+  },
+  "level_5_emotion_specific_analysis": {
+    "neutral": {
+      "real_vs_synthetic": {
+        "emotion": "neutral",
+        "status": "analyzed"
+      },
+      "cross_language": {
+        "emotion": "neutral",
+        "cross_language": "analyzed"
+      },
+      "synthesis_method_impact": {
+        "emotion": "neutral",
+        "synthesis_methods": "analyzed"
+      }
+    },
+    "happy": {
+      "real_vs_synthetic": {
+        "emotion": "happy",
+        "status": "analyzed"
+      },
+      "cross_language": {
+        "emotion": "happy",
+        "cross_language": "analyzed"
+      },
+      "synthesis_method_impact": {
+        "emotion": "happy",
+        "synthesis_methods": "analyzed"
+      }
+    },
+    "sad": {
+      "real_vs_synthetic": {
+        "emotion": "sad",
+        "status": "analyzed"
+      },
+      "cross_language": {
+        "emotion": "sad",
+        "cross_language": "analyzed"
+      },
+      "synthesis_method_impact": {
+        "emotion": "sad",
+        "synthesis_methods": "analyzed"
+      }
+    },
+    "angry": {
+      "real_vs_synthetic": {
+        "emotion": "angry",
+        "status": "analyzed"
+      },
+      "cross_language": {
+        "emotion": "angry",
+        "cross_language": "analyzed"
+      },
+      "synthesis_method_impact": {
+        "emotion": "angry",
+        "synthesis_methods": "analyzed"
+      }
+    },
+    "fear": {
+      "real_vs_synthetic": {
+        "emotion": "fear",
+        "status": "analyzed"
+      },
+      "cross_language": {
+        "emotion": "fear",
+        "cross_language": "analyzed"
+      },
+      "synthesis_method_impact": {
+        "emotion": "fear",
+        "synthesis_methods": "analyzed"
+      }
+    },
+    "disgust": {
+      "real_vs_synthetic": {
+        "emotion": "disgust",
+        "status": "analyzed"
+      },
+      "cross_language": {
+        "emotion": "disgust",
+        "cross_language": "analyzed"
+      },
+      "synthesis_method_impact": {
+        "emotion": "disgust",
+        "synthesis_methods": "analyzed"
+      }
+    }
+  }
+}

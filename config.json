@@ -1,0 +1,29 @@
+{
+  "data": {
+    "real_metadata_path": "data/real_audio_metadata.csv",
+    "synthetic_metadata_path": "data/synthetic_audio_metadata.csv",
+    "audio_base_path": "data/audio"
+  },
+  "processing": {
+    "sample_rate": 22050,
+    "batch_size": 100,
+    "cache_features": true
+  },
+  "features": {
+    "prosodic_features": true,
+    "voice_quality_features": true,
+    "spectral_features": true,
+    "formant_features": true
+  },
+  "analysis": {
+    "statistical_tests": true,
+    "emotion_specific_analysis": true,
+    "generate_plots": true,
+    "save_intermediate_results": true
+  },
+  "output": {
+    "output_dir": "results",
+    "save_cache": true,
+    "plot_format": "png"
+  }
+}
