@@ -58,13 +58,13 @@ class BalancedSampler:
     def _parse_synthetic_config(self, syn_config):
         parsed = []
         arr = syn_config
-        for i in range(0, len(arr), 3):
-            parsed.append((arr[i], arr[i+1], arr[i+2]))
+        for i in range(0, len(arr), 2):
+            parsed.append((arr[i], arr[i+1]))
         return parsed
 
 if __name__ == '__main__':
 
-    with open('../configs/test_configs.json', 'r') as f:
+    with open('./configs/test_configs.json', 'r') as f:
         configs = json.load(f)
 
     sampler = BalancedSampler(random_seed=42)
@@ -74,21 +74,27 @@ if __name__ == '__main__':
     for case_id, cfg in configs.items():
         samples = []
 
-        # 1) Real 데이터 샘플링
-        real_ds, real_count, _ = cfg['real']
-        real_meta_fp = f"data/real_audio_metadata_{real_ds}.csv"
+        # 1) Real 데이터 샘플링 (비율 기반)
+        real_ds, real_ratio = cfg['real']
+        real_meta_fp = f"data/metadata/real_audio_metadata_{real_ds}.csv"
         real_df = pd.read_csv(real_meta_fp)
+        real_count = int(len(real_df) * real_ratio)
         real_sampled = sampler._balanced_sample(real_df, real_count)
         real_sampled['data_type'] = 'real'
         samples.append(real_sampled)
 
-        # 2) Synthetic 데이터 샘플링
-        syn_entries = sampler._parse_synthetic_config(cfg['syn'])
-        for syn_ds, syn_count, _ in syn_entries:
-            # '-'를 '_'로 바꿔 파일명 매칭
-            syn_key = syn_ds.replace('-', '_')
-            syn_meta_fp = f"data/synthetic_audio_metadata_{syn_key}.csv"
+        # 2) Synthetic 데이터 샘플링 (비율 기반, 1차/2차원 모두 지원)
+        syn_counts = []
+        syn_cfg = cfg['syn']
+        if isinstance(syn_cfg[0], list):
+            syn_entries = syn_cfg
+        else:
+            syn_entries = [syn_cfg]
+        for syn_ds, syn_ratio in syn_entries:
+            syn_meta_fp = f"data/metadata/synthetic_audio_metadata_{syn_ds}.csv"
             syn_df = pd.read_csv(syn_meta_fp)
+            syn_count = int(len(syn_df) * syn_ratio)
+            syn_counts.append(syn_count)
             syn_sampled = sampler._balanced_sample(syn_df, syn_count)
             syn_sampled['data_type'] = 'synthetic'
             samples.append(syn_sampled)
@@ -99,6 +105,6 @@ if __name__ == '__main__':
         out_fp = f"results/case_metadata/{case_id}.csv"
         case_df.to_csv(out_fp, index=False)
 
-        print(f" - {case_id}: real={real_count}, syn={[c for (_,c,_) in syn_entries]} → total {len(case_df)} rows saved to {out_fp}")
+        print(f" - {case_id}: real={real_count}, syn={syn_counts} → total {len(case_df)} rows saved to {out_fp}")
 
     print("Case sampling complete.")

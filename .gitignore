@@ -1,3 +1,12 @@
 /results/features/
 *.npy
 *.pkl
+
+
+venv/
+__pycache__/
+results/*.csv
+results/*.log
+results/
+*.log
+data/

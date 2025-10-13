@@ -6,7 +6,7 @@ import os
 import json
 import logging
 import pandas as pd
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from tqdm import tqdm
 import multiprocessing as mp
 
@@ -30,7 +30,11 @@ class BatchFeatureExtractor:
         self.config = config
         self.logger = logging.getLogger(__name__)
 
-    def extract_all_cases_features(self, case_metadata_dict):
+    def extract_all_cases_features(self):
+        from pathlib import Path
+        meta_dir = Path('results') / 'case_metadata'
+        case_files = list(meta_dir.glob('*.csv'))
+        
         feature_groups = [
             ('[1/4]Prosodic',     'prosodic',       extract_prosodic_features),
             ('[2/4]Voice_Quality','voice_quality',  extract_voice_quality_features),
@@ -40,24 +44,44 @@ class BatchFeatureExtractor:
 
         for label, feature_type, fn in feature_groups:
             self.logger.info(f"Starting {label}")
-            for case_id, df in case_metadata_dict.items():
+            for fp in case_files:
+                case_id = fp.stem
+                df = pd.read_csv(fp)
+                self.logger.info(f"Loaded metadata for case {case_id}: {len(df)} rows")
+                print(f"[DEBUG] {case_id}: df.shape={df.shape}, columns={list(df.columns)}")
+                if df.empty:
+                    print(f"[WARN] {case_id} is empty, skipping")
+                    continue
                 desc = f"{case_id}-{label}"
                 tasks = [(case_id, row.to_dict(), feature_type) for _, row in df.iterrows()]
+                print(f"[DEBUG] {case_id}: {len(tasks)} tasks")
+                if tasks:
+                    # 첫 task 수동 테스트
+                    try:
+                        test_res = self._process_single(tasks[0])
+                        print(f"[DEBUG] First task success: {test_res is not None}")
+                    except Exception as e:
+                        print(f"[ERROR] First task failed: {e}")
+                        continue
                 results = []
-                with ProcessPoolExecutor(max_workers=self.n_workers) as executor:
-                    for res in tqdm(
-                        executor.map(self._process_single, tasks, chunksize=100),
-                        total=len(tasks), desc=desc, unit="file"
-                    ):
-                        results.append(res)
+                # ThreadPoolExecutor로 실행 (CPU 사용률 높이기 위해)
+                with ThreadPoolExecutor(max_workers=self.n_workers) as executor:
+                    futures = [executor.submit(self._process_single, task) for task in tasks]
+                    for future in tqdm(as_completed(futures), total=len(tasks), desc=desc, unit="file"):
+                        try:
+                            res = future.result()
+                            results.append(res)
+                        except Exception as e:
+                            print(f"[ERROR] Task failed: {e}")
+                            break
 
                 # 결과 저장
                 # res = (case_id, feature_type, feats_dict)  
                 for cid, ftype, feats_list in self._group_results(results):
-                    out_dir = Path(self.config['output']['output_dir']) / 'features' / cid
+                    out_dir = Path(self.config['output']['output_dir']) / 'features'
                     out_dir.mkdir(parents=True, exist_ok=True)
                     pd.DataFrame(feats_list).to_csv(
-                        out_dir / f"{ftype}_features.csv", index=False
+                        out_dir / f"{ftype}_features_{cid}.csv", index=False
                     )
                     self.logger.info(f"Saved {cid}-{ftype}: {len(feats_list)} rows")
 
@@ -116,15 +140,7 @@ if __name__ == '__main__':
     with open('config.json', 'r') as f:
         config = json.load(f)
 
-    # 메타데이터 로드
-    meta_dir = Path('results') / 'case_metadata'
-    case_metadata = {}
-    for fp in meta_dir.glob('*.csv'):
-        case_id = fp.stem
-        case_metadata[case_id] = pd.read_csv(fp)
-        logger.info(f"Loaded metadata for case {case_id}: {len(case_metadata[case_id])} rows")
-
     # 실행
     extractor = BatchFeatureExtractor(config)
-    extractor.extract_all_cases_features(case_metadata)
+    extractor.extract_all_cases_features()
     logger.info("All case features extraction complete.")

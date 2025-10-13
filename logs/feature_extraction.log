@@ -1,715 +1,94 @@
-2025-10-06 14:26:35,454 - INFO - Loaded metadata for case C-01: 5955 rows
-2025-10-06 14:26:35,479 - INFO - Loaded metadata for case C-02: 5954 rows
-2025-10-06 14:26:35,505 - INFO - Loaded metadata for case C-03: 5955 rows
-2025-10-06 14:26:35,529 - INFO - Loaded metadata for case C-04: 5955 rows
-2025-10-06 14:26:35,554 - INFO - Loaded metadata for case C-05: 5954 rows
-2025-10-06 14:26:35,579 - INFO - Loaded metadata for case C-06: 5955 rows
-2025-10-06 14:26:35,604 - INFO - Loaded metadata for case C-07: 5955 rows
-2025-10-06 14:26:35,628 - INFO - Loaded metadata for case C-08: 5954 rows
-2025-10-06 14:26:35,652 - INFO - Loaded metadata for case C-09: 5955 rows
-2025-10-06 14:26:35,675 - INFO - Loaded metadata for case C-11: 5955 rows
-2025-10-06 14:26:35,698 - INFO - Loaded metadata for case C-12: 5954 rows
-2025-10-06 14:26:35,722 - INFO - Loaded metadata for case C-13: 5955 rows
-2025-10-06 14:26:35,745 - INFO - Loaded metadata for case C-14: 5955 rows
-2025-10-06 14:26:35,768 - INFO - Loaded metadata for case C-15: 5954 rows
-2025-10-06 14:26:35,793 - INFO - Loaded metadata for case C-16: 5955 rows
-2025-10-06 14:26:35,814 - INFO - Loaded metadata for case C-21: 5954 rows
-2025-10-06 14:26:35,836 - INFO - Loaded metadata for case C-22: 5955 rows
-2025-10-06 14:26:35,859 - INFO - Loaded metadata for case C-23: 5955 rows
-2025-10-06 14:26:35,880 - INFO - Loaded metadata for case C-24: 5954 rows
-2025-10-06 14:26:35,902 - INFO - Loaded metadata for case C-25: 5955 rows
-2025-10-06 14:26:35,925 - INFO - Loaded metadata for case C-26: 5955 rows
-2025-10-06 14:26:35,948 - INFO - Loaded metadata for case C-31: 5954 rows
-2025-10-06 14:26:35,970 - INFO - Loaded metadata for case C-32: 5955 rows
-2025-10-06 14:26:35,994 - INFO - Loaded metadata for case C-33: 5955 rows
-2025-10-06 14:26:36,017 - INFO - Loaded metadata for case C-34: 5954 rows
-2025-10-06 14:26:36,041 - INFO - Loaded metadata for case C-35: 5955 rows
-2025-10-06 14:26:36,066 - INFO - Loaded metadata for case C-36: 5955 rows
-2025-10-06 14:26:36,090 - INFO - Loaded metadata for case C-41: 5954 rows
-2025-10-06 14:26:36,113 - INFO - Loaded metadata for case C-42: 5953 rows
-2025-10-06 14:26:36,136 - INFO - Loaded metadata for case C-43: 5953 rows
-2025-10-06 14:26:36,171 - INFO - Loaded metadata for case C-51: 11908 rows
-2025-10-06 14:26:36,228 - INFO - Loaded metadata for case C-52: 17862 rows
-2025-10-06 14:26:36,295 - INFO - Loaded metadata for case C-53: 23816 rows
-2025-10-06 14:26:36,330 - INFO - Loaded metadata for case C-54: 11908 rows
-2025-10-06 14:26:36,382 - INFO - Loaded metadata for case C-55: 17862 rows
-2025-10-06 14:26:36,447 - INFO - Loaded metadata for case C-56: 23816 rows
-2025-10-06 14:26:36,486 - INFO - Loaded metadata for case C-57: 11908 rows
-2025-10-06 14:26:36,539 - INFO - Loaded metadata for case C-58: 17862 rows
-2025-10-06 14:26:36,615 - INFO - Loaded metadata for case C-59: 23816 rows
-2025-10-06 14:26:36,652 - INFO - Loaded metadata for case C-61: 11908 rows
-2025-10-06 14:26:36,710 - INFO - Loaded metadata for case C-62: 17862 rows
-2025-10-06 14:26:36,780 - INFO - Loaded metadata for case C-63: 23816 rows
-2025-10-06 14:26:36,823 - INFO - Loaded metadata for case C-64: 11908 rows
-2025-10-06 14:26:36,904 - INFO - Loaded metadata for case C-65: 17862 rows
-2025-10-06 14:26:36,980 - INFO - Loaded metadata for case C-66: 23816 rows
-2025-10-06 14:26:37,014 - INFO - Loaded metadata for case C-71: 11908 rows
-2025-10-06 14:26:37,063 - INFO - Loaded metadata for case C-72: 17862 rows
-2025-10-06 14:26:37,123 - INFO - Loaded metadata for case C-73: 23816 rows
-2025-10-06 14:26:37,158 - INFO - Loaded metadata for case C-74: 11908 rows
-2025-10-06 14:26:37,206 - INFO - Loaded metadata for case C-75: 17862 rows
-2025-10-06 14:26:37,269 - INFO - Loaded metadata for case C-76: 23816 rows
-2025-10-06 14:26:37,303 - INFO - Loaded metadata for case C-81: 11908 rows
-2025-10-06 14:26:37,357 - INFO - Loaded metadata for case C-82: 17862 rows
-2025-10-06 14:26:37,418 - INFO - Loaded metadata for case C-83: 23816 rows
-2025-10-06 14:26:37,453 - INFO - Loaded metadata for case C-84: 11908 rows
-2025-10-06 14:26:37,508 - INFO - Loaded metadata for case C-85: 17862 rows
-2025-10-06 14:26:37,571 - INFO - Loaded metadata for case C-86: 23816 rows
-2025-10-06 14:26:37,606 - INFO - Loaded metadata for case C-91: 11910 rows
-2025-10-06 14:26:37,653 - INFO - Loaded metadata for case C-92: 17862 rows
-2025-10-06 14:26:37,712 - INFO - Loaded metadata for case C-93: 23818 rows
-2025-10-06 14:26:37,719 - INFO - Loaded metadata for case O-01: 845 rows
-2025-10-06 14:26:37,739 - INFO - Loaded metadata for case O-02: 5954 rows
-2025-10-06 14:26:37,752 - INFO - Loaded metadata for case O-03: 1920 rows
-2025-10-06 14:26:37,757 - INFO - Loaded metadata for case O-04: 362 rows
-2025-10-06 14:26:37,761 - INFO - Loaded metadata for case O-05: 336 rows
-2025-10-06 14:26:37,768 - INFO - Loaded metadata for case R-01: 845 rows
-2025-10-06 14:26:37,775 - INFO - Loaded metadata for case R-02: 846 rows
-2025-10-06 14:26:37,781 - INFO - Loaded metadata for case R-03: 845 rows
-2025-10-06 14:26:37,789 - INFO - Loaded metadata for case R-04: 845 rows
-2025-10-06 14:26:37,796 - INFO - Loaded metadata for case R-05: 846 rows
-2025-10-06 14:26:37,804 - INFO - Loaded metadata for case R-06: 845 rows
-2025-10-06 14:26:37,810 - INFO - Loaded metadata for case R-07: 845 rows
-2025-10-06 14:26:37,817 - INFO - Loaded metadata for case R-08: 846 rows
-2025-10-06 14:26:37,824 - INFO - Loaded metadata for case R-09: 845 rows
-2025-10-06 14:26:37,830 - INFO - Loaded metadata for case R-11: 845 rows
-2025-10-06 14:26:37,839 - INFO - Loaded metadata for case R-12: 846 rows
-2025-10-06 14:26:37,846 - INFO - Loaded metadata for case R-13: 845 rows
-2025-10-06 14:26:37,853 - INFO - Loaded metadata for case R-14: 845 rows
-2025-10-06 14:26:37,860 - INFO - Loaded metadata for case R-15: 846 rows
-2025-10-06 14:26:37,867 - INFO - Loaded metadata for case R-16: 845 rows
-2025-10-06 14:26:37,873 - INFO - Loaded metadata for case R-21: 846 rows
-2025-10-06 14:26:37,879 - INFO - Loaded metadata for case R-22: 845 rows
-2025-10-06 14:26:37,887 - INFO - Loaded metadata for case R-23: 845 rows
-2025-10-06 14:26:37,894 - INFO - Loaded metadata for case R-24: 846 rows
-2025-10-06 14:26:37,900 - INFO - Loaded metadata for case R-25: 845 rows
-2025-10-06 14:26:37,907 - INFO - Loaded metadata for case R-26: 845 rows
-2025-10-06 14:26:37,914 - INFO - Loaded metadata for case R-31: 846 rows
-2025-10-06 14:26:37,921 - INFO - Loaded metadata for case R-32: 845 rows
-2025-10-06 14:26:37,928 - INFO - Loaded metadata for case R-33: 845 rows
-2025-10-06 14:26:37,936 - INFO - Loaded metadata for case R-34: 846 rows
-2025-10-06 14:26:37,942 - INFO - Loaded metadata for case R-35: 845 rows
-2025-10-06 14:26:37,949 - INFO - Loaded metadata for case R-36: 845 rows
-2025-10-06 14:26:37,955 - INFO - Loaded metadata for case R-41: 846 rows
-2025-10-06 14:26:37,962 - INFO - Loaded metadata for case R-42: 847 rows
-2025-10-06 14:26:37,969 - INFO - Loaded metadata for case R-43: 843 rows
-2025-10-06 14:26:37,979 - INFO - Loaded metadata for case R-51: 1690 rows
-2025-10-06 14:26:37,993 - INFO - Loaded metadata for case R-52: 2535 rows
-2025-10-06 14:26:38,009 - INFO - Loaded metadata for case R-53: 3380 rows
-2025-10-06 14:26:38,020 - INFO - Loaded metadata for case R-54: 1690 rows
-2025-10-06 14:26:38,033 - INFO - Loaded metadata for case R-55: 2535 rows
-2025-10-06 14:26:38,051 - INFO - Loaded metadata for case R-56: 3380 rows
-2025-10-06 14:26:38,061 - INFO - Loaded metadata for case R-57: 1690 rows
-2025-10-06 14:26:38,074 - INFO - Loaded metadata for case R-58: 2535 rows
-2025-10-06 14:26:38,091 - INFO - Loaded metadata for case R-59: 3380 rows
-2025-10-06 14:26:38,102 - INFO - Loaded metadata for case R-61: 1690 rows
-2025-10-06 14:26:38,115 - INFO - Loaded metadata for case R-62: 2535 rows
-2025-10-06 14:26:38,132 - INFO - Loaded metadata for case R-63: 3380 rows
-2025-10-06 14:26:38,143 - INFO - Loaded metadata for case R-64: 1690 rows
-2025-10-06 14:26:38,156 - INFO - Loaded metadata for case R-65: 2535 rows
-2025-10-06 14:26:38,173 - INFO - Loaded metadata for case R-66: 3380 rows
-2025-10-06 14:26:38,183 - INFO - Loaded metadata for case R-71: 1691 rows
-2025-10-06 14:26:38,196 - INFO - Loaded metadata for case R-72: 2535 rows
-2025-10-06 14:26:38,213 - INFO - Loaded metadata for case R-73: 3381 rows
-2025-10-06 14:26:38,224 - INFO - Loaded metadata for case R-74: 1691 rows
-2025-10-06 14:26:38,239 - INFO - Loaded metadata for case R-75: 2535 rows
-2025-10-06 14:26:38,257 - INFO - Loaded metadata for case R-76: 3381 rows
-2025-10-06 14:26:38,269 - INFO - Loaded metadata for case R-81: 1691 rows
-2025-10-06 14:26:38,284 - INFO - Loaded metadata for case R-82: 2535 rows
-2025-10-06 14:26:38,300 - INFO - Loaded metadata for case R-83: 3381 rows
-2025-10-06 14:26:38,310 - INFO - Loaded metadata for case R-84: 1691 rows
-2025-10-06 14:26:38,324 - INFO - Loaded metadata for case R-85: 2535 rows
-2025-10-06 14:26:38,340 - INFO - Loaded metadata for case R-86: 3381 rows
-2025-10-06 14:26:38,349 - INFO - Loaded metadata for case R-91: 1689 rows
-2025-10-06 14:26:38,363 - INFO - Loaded metadata for case R-92: 2537 rows
-2025-10-06 14:26:38,378 - INFO - Loaded metadata for case R-93: 3381 rows
-2025-10-06 14:26:38,386 - INFO - Loaded metadata for case S-01: 845 rows
-2025-10-06 14:26:38,392 - INFO - Loaded metadata for case S-02: 845 rows
-2025-10-06 14:26:38,400 - INFO - Loaded metadata for case S-03: 845 rows
-2025-10-06 14:26:38,406 - INFO - Loaded metadata for case S-04: 845 rows
-2025-10-06 14:26:38,413 - INFO - Loaded metadata for case S-05: 845 rows
-2025-10-06 14:26:38,436 - INFO - Loaded metadata for case S-06: 5954 rows
-2025-10-06 14:26:38,460 - INFO - Loaded metadata for case S-07: 5954 rows
-2025-10-06 14:26:38,466 - INFO - Loaded metadata for case S-08: 846 rows
-2025-10-06 14:26:38,473 - INFO - Loaded metadata for case S-09: 846 rows
-2025-10-06 14:26:38,494 - INFO - Loaded metadata for case S-10: 5954 rows
-2025-10-06 14:26:38,516 - INFO - Loaded metadata for case S-11: 5954 rows
-2025-10-06 14:26:38,524 - INFO - Loaded metadata for case S-12: 846 rows
-2025-10-06 14:26:38,531 - INFO - Loaded metadata for case S-13: 846 rows
-2025-10-06 14:26:38,554 - INFO - Loaded metadata for case S-14: 5954 rows
-2025-10-06 14:26:38,577 - INFO - Loaded metadata for case S-15: 5954 rows
-2025-10-06 14:26:38,584 - INFO - Loaded metadata for case S-16: 844 rows
-2025-10-06 14:26:38,605 - INFO - Loaded metadata for case S-17: 5956 rows
-2025-10-06 14:26:38,605 - INFO - Starting [1/4]Prosodic
-2025-10-06 14:27:23,969 - INFO - Saved C-01-prosodic: 5955 rows
-2025-10-06 14:28:10,167 - INFO - Saved C-02-prosodic: 5954 rows
-2025-10-06 14:29:00,760 - INFO - Saved C-03-prosodic: 5955 rows
-2025-10-06 14:29:43,702 - INFO - Saved C-04-prosodic: 5955 rows
-2025-10-06 14:30:30,759 - INFO - Saved C-05-prosodic: 5954 rows
-2025-10-06 14:31:20,200 - INFO - Saved C-06-prosodic: 5955 rows
-2025-10-06 14:32:03,728 - INFO - Saved C-07-prosodic: 5955 rows
-2025-10-06 14:32:50,817 - INFO - Saved C-08-prosodic: 5954 rows
-2025-10-06 14:33:42,506 - INFO - Saved C-09-prosodic: 5955 rows
-2025-10-06 14:34:25,644 - INFO - Saved C-11-prosodic: 5955 rows
-2025-10-06 14:35:12,725 - INFO - Saved C-12-prosodic: 5954 rows
-2025-10-06 14:36:04,379 - INFO - Saved C-13-prosodic: 5955 rows
-2025-10-06 14:36:47,311 - INFO - Saved C-14-prosodic: 5955 rows
-2025-10-06 14:37:33,880 - INFO - Saved C-15-prosodic: 5954 rows
-2025-10-06 14:38:25,172 - INFO - Saved C-16-prosodic: 5955 rows
-2025-10-06 14:39:08,781 - INFO - Saved C-21-prosodic: 5954 rows
-2025-10-06 14:39:56,346 - INFO - Saved C-22-prosodic: 5955 rows
-2025-10-06 14:40:48,188 - INFO - Saved C-23-prosodic: 5955 rows
-2025-10-06 14:41:31,767 - INFO - Saved C-24-prosodic: 5954 rows
-2025-10-06 14:42:16,861 - INFO - Saved C-25-prosodic: 5955 rows
-2025-10-06 14:43:06,585 - INFO - Saved C-26-prosodic: 5955 rows
-2025-10-06 14:43:49,016 - INFO - Saved C-31-prosodic: 5954 rows
-2025-10-06 14:44:34,674 - INFO - Saved C-32-prosodic: 5955 rows
-2025-10-06 14:45:23,411 - INFO - Saved C-33-prosodic: 5955 rows
-2025-10-06 14:46:06,118 - INFO - Saved C-34-prosodic: 5954 rows
-2025-10-06 14:46:50,864 - INFO - Saved C-35-prosodic: 5955 rows
-2025-10-06 14:47:39,173 - INFO - Saved C-36-prosodic: 5955 rows
-2025-10-06 14:48:20,917 - INFO - Saved C-41-prosodic: 5954 rows
-2025-10-06 14:49:07,786 - INFO - Saved C-42-prosodic: 5953 rows
-2025-10-06 14:50:03,320 - INFO - Saved C-43-prosodic: 5953 rows
-2025-10-06 14:51:23,141 - INFO - Saved C-51-prosodic: 11908 rows
-2025-10-06 14:53:19,918 - INFO - Saved C-52-prosodic: 17862 rows
-2025-10-06 14:56:03,940 - INFO - Saved C-53-prosodic: 23816 rows
-2025-10-06 14:57:22,490 - INFO - Saved C-54-prosodic: 11908 rows
-2025-10-06 14:59:17,873 - INFO - Saved C-55-prosodic: 17862 rows
-2025-10-06 15:01:50,895 - INFO - Saved C-56-prosodic: 23816 rows
-2025-10-06 15:03:05,734 - INFO - Saved C-57-prosodic: 11908 rows
-2025-10-06 15:05:05,084 - INFO - Saved C-58-prosodic: 17862 rows
-2025-10-06 15:07:44,464 - INFO - Saved C-59-prosodic: 23816 rows
-2025-10-06 15:09:00,433 - INFO - Saved C-61-prosodic: 11908 rows
-2025-10-06 15:11:01,170 - INFO - Saved C-62-prosodic: 17862 rows
-2025-10-06 15:13:42,347 - INFO - Saved C-63-prosodic: 23816 rows
-2025-10-06 15:15:05,132 - INFO - Saved C-64-prosodic: 11908 rows
-2025-10-06 15:17:05,624 - INFO - Saved C-65-prosodic: 17862 rows
-2025-10-06 15:19:37,833 - INFO - Saved C-66-prosodic: 23816 rows
-2025-10-06 15:20:53,112 - INFO - Saved C-71-prosodic: 11908 rows
-2025-10-06 15:22:45,472 - INFO - Saved C-72-prosodic: 17862 rows
-2025-10-06 15:25:19,860 - INFO - Saved C-73-prosodic: 23816 rows
-2025-10-06 15:26:37,094 - INFO - Saved C-74-prosodic: 11908 rows
-2025-10-06 15:28:32,691 - INFO - Saved C-75-prosodic: 17862 rows
-2025-10-06 15:31:03,421 - INFO - Saved C-76-prosodic: 23816 rows
-2025-10-06 15:32:19,632 - INFO - Saved C-81-prosodic: 11908 rows
-2025-10-06 15:34:16,039 - INFO - Saved C-82-prosodic: 17862 rows
-2025-10-06 15:36:50,674 - INFO - Saved C-83-prosodic: 23816 rows
-2025-10-06 15:38:07,899 - INFO - Saved C-84-prosodic: 11908 rows
-2025-10-06 15:40:05,067 - INFO - Saved C-85-prosodic: 17862 rows
-2025-10-06 15:42:39,107 - INFO - Saved C-86-prosodic: 23816 rows
-2025-10-06 15:43:57,850 - INFO - Saved C-91-prosodic: 11910 rows
-2025-10-06 15:45:53,309 - INFO - Saved C-92-prosodic: 17862 rows
-2025-10-06 15:48:26,558 - INFO - Saved C-93-prosodic: 23818 rows
-2025-10-06 15:48:43,380 - INFO - Saved O-01-prosodic: 845 rows
-2025-10-06 15:49:21,718 - INFO - Saved O-02-prosodic: 5954 rows
-2025-10-06 15:49:43,536 - INFO - Saved O-03-prosodic: 1920 rows
-2025-10-06 15:49:52,725 - INFO - Saved O-04-prosodic: 362 rows
-2025-10-06 15:50:02,399 - INFO - Saved O-05-prosodic: 336 rows
-2025-10-06 15:50:19,142 - INFO - Saved R-01-prosodic: 845 rows
-2025-10-06 15:50:36,628 - INFO - Saved R-02-prosodic: 846 rows
-2025-10-06 15:50:54,097 - INFO - Saved R-03-prosodic: 845 rows
-2025-10-06 15:51:11,543 - INFO - Saved R-04-prosodic: 845 rows
-2025-10-06 15:51:29,155 - INFO - Saved R-05-prosodic: 846 rows
-2025-10-06 15:51:46,979 - INFO - Saved R-06-prosodic: 845 rows
-2025-10-06 15:52:04,403 - INFO - Saved R-07-prosodic: 845 rows
-2025-10-06 15:52:22,255 - INFO - Saved R-08-prosodic: 846 rows
-2025-10-06 15:52:40,429 - INFO - Saved R-09-prosodic: 845 rows
-2025-10-06 15:52:57,944 - INFO - Saved R-11-prosodic: 845 rows
-2025-10-06 15:53:15,526 - INFO - Saved R-12-prosodic: 846 rows
-2025-10-06 15:53:33,124 - INFO - Saved R-13-prosodic: 845 rows
-2025-10-06 15:53:50,505 - INFO - Saved R-14-prosodic: 845 rows
-2025-10-06 15:54:08,315 - INFO - Saved R-15-prosodic: 846 rows
-2025-10-06 15:54:25,866 - INFO - Saved R-16-prosodic: 845 rows
-2025-10-06 15:54:43,124 - INFO - Saved R-21-prosodic: 846 rows
-2025-10-06 15:55:00,750 - INFO - Saved R-22-prosodic: 845 rows
-2025-10-06 15:55:18,553 - INFO - Saved R-23-prosodic: 845 rows
-2025-10-06 15:55:35,584 - INFO - Saved R-24-prosodic: 846 rows
-2025-10-06 15:55:53,626 - INFO - Saved R-25-prosodic: 845 rows
-2025-10-06 15:56:11,660 - INFO - Saved R-26-prosodic: 845 rows
-2025-10-06 15:56:28,650 - INFO - Saved R-31-prosodic: 846 rows
-2025-10-06 15:56:46,040 - INFO - Saved R-32-prosodic: 845 rows
-2025-10-06 15:57:04,174 - INFO - Saved R-33-prosodic: 845 rows
-2025-10-06 15:57:21,208 - INFO - Saved R-34-prosodic: 846 rows
-2025-10-06 15:57:39,013 - INFO - Saved R-35-prosodic: 845 rows
-2025-10-06 15:57:57,135 - INFO - Saved R-36-prosodic: 845 rows
-2025-10-06 15:58:14,283 - INFO - Saved R-41-prosodic: 846 rows
-2025-10-06 15:58:31,180 - INFO - Saved R-42-prosodic: 847 rows
-2025-10-06 15:58:48,998 - INFO - Saved R-43-prosodic: 843 rows
-2025-10-06 15:59:13,946 - INFO - Saved R-51-prosodic: 1690 rows
-2025-10-06 15:59:44,910 - INFO - Saved R-52-prosodic: 2535 rows
-2025-10-06 16:00:21,478 - INFO - Saved R-53-prosodic: 3380 rows
-2025-10-06 16:00:46,689 - INFO - Saved R-54-prosodic: 1690 rows
-2025-10-06 16:01:17,543 - INFO - Saved R-55-prosodic: 2535 rows
-2025-10-06 16:01:53,222 - INFO - Saved R-56-prosodic: 3380 rows
-2025-10-06 16:02:19,344 - INFO - Saved R-57-prosodic: 1690 rows
-2025-10-06 16:02:50,110 - INFO - Saved R-58-prosodic: 2535 rows
-2025-10-06 16:03:26,442 - INFO - Saved R-59-prosodic: 3380 rows
-2025-10-06 16:03:51,661 - INFO - Saved R-61-prosodic: 1690 rows
-2025-10-06 16:04:23,003 - INFO - Saved R-62-prosodic: 2535 rows
-2025-10-06 16:04:59,329 - INFO - Saved R-63-prosodic: 3380 rows
-2025-10-06 16:05:24,412 - INFO - Saved R-64-prosodic: 1690 rows
-2025-10-06 16:05:55,345 - INFO - Saved R-65-prosodic: 2535 rows
-2025-10-06 16:06:31,549 - INFO - Saved R-66-prosodic: 3380 rows
-2025-10-06 16:06:57,023 - INFO - Saved R-71-prosodic: 1691 rows
-2025-10-06 16:07:27,057 - INFO - Saved R-72-prosodic: 2535 rows
-2025-10-06 16:08:02,196 - INFO - Saved R-73-prosodic: 3381 rows
-2025-10-06 16:08:26,626 - INFO - Saved R-74-prosodic: 1691 rows
-2025-10-06 16:08:56,174 - INFO - Saved R-75-prosodic: 2535 rows
-2025-10-06 16:09:30,749 - INFO - Saved R-76-prosodic: 3381 rows
-2025-10-06 16:09:55,434 - INFO - Saved R-81-prosodic: 1691 rows
-2025-10-06 16:10:25,010 - INFO - Saved R-82-prosodic: 2535 rows
-2025-10-06 16:10:59,965 - INFO - Saved R-83-prosodic: 3381 rows
-2025-10-06 16:11:24,419 - INFO - Saved R-84-prosodic: 1691 rows
-2025-10-06 16:11:53,703 - INFO - Saved R-85-prosodic: 2535 rows
-2025-10-06 16:12:28,625 - INFO - Saved R-86-prosodic: 3381 rows
-2025-10-06 16:12:53,089 - INFO - Saved R-91-prosodic: 1689 rows
-2025-10-06 16:13:23,186 - INFO - Saved R-92-prosodic: 2537 rows
-2025-10-06 16:13:57,046 - INFO - Saved R-93-prosodic: 3381 rows
-2025-10-06 16:14:14,632 - INFO - Saved S-01-prosodic: 845 rows
-2025-10-06 16:14:31,728 - INFO - Saved S-02-prosodic: 845 rows
-2025-10-06 16:14:49,899 - INFO - Saved S-03-prosodic: 845 rows
-2025-10-06 16:15:08,174 - INFO - Saved S-04-prosodic: 845 rows
-2025-10-06 16:15:26,562 - INFO - Saved S-05-prosodic: 845 rows
-2025-10-06 16:16:20,927 - INFO - Saved S-06-prosodic: 5954 rows
-2025-10-06 16:17:12,755 - INFO - Saved S-07-prosodic: 5954 rows
-2025-10-06 16:17:30,517 - INFO - Saved S-08-prosodic: 846 rows
-2025-10-06 16:17:48,322 - INFO - Saved S-09-prosodic: 846 rows
-2025-10-06 16:18:40,839 - INFO - Saved S-10-prosodic: 5954 rows
-2025-10-06 16:19:33,219 - INFO - Saved S-11-prosodic: 5954 rows
-2025-10-06 16:19:50,961 - INFO - Saved S-12-prosodic: 846 rows
-2025-10-06 16:20:08,801 - INFO - Saved S-13-prosodic: 846 rows
-2025-10-06 16:21:00,934 - INFO - Saved S-14-prosodic: 5954 rows
-2025-10-06 16:21:53,820 - INFO - Saved S-15-prosodic: 5954 rows
-2025-10-06 16:22:11,469 - INFO - Saved S-16-prosodic: 844 rows
-2025-10-06 16:23:04,279 - INFO - Saved S-17-prosodic: 5956 rows
-2025-10-06 16:23:04,279 - INFO - Starting [2/4]Voice_Quality
-2025-10-06 16:23:38,453 - INFO - Saved C-01-voice_quality: 5955 rows
-2025-10-06 16:24:20,401 - INFO - Saved C-02-voice_quality: 5954 rows
-2025-10-06 16:25:11,488 - INFO - Saved C-03-voice_quality: 5955 rows
-2025-10-06 16:25:44,229 - INFO - Saved C-04-voice_quality: 5955 rows
-2025-10-06 16:26:26,645 - INFO - Saved C-05-voice_quality: 5954 rows
-2025-10-06 16:27:17,285 - INFO - Saved C-06-voice_quality: 5955 rows
-2025-10-06 16:28:00,067 - INFO - Saved C-07-voice_quality: 5955 rows
-2025-10-06 16:29:00,526 - INFO - Saved C-08-voice_quality: 5954 rows
-2025-10-06 16:30:17,008 - INFO - Saved C-09-voice_quality: 5955 rows
-2025-10-06 16:30:51,795 - INFO - Saved C-11-voice_quality: 5955 rows
-2025-10-06 16:31:34,909 - INFO - Saved C-12-voice_quality: 5954 rows
-2025-10-06 16:32:27,111 - INFO - Saved C-13-voice_quality: 5955 rows
-2025-10-06 16:33:00,032 - INFO - Saved C-14-voice_quality: 5955 rows
-2025-10-06 16:33:41,871 - INFO - Saved C-15-voice_quality: 5954 rows
-2025-10-06 16:34:32,061 - INFO - Saved C-16-voice_quality: 5955 rows
-2025-10-06 16:35:08,799 - INFO - Saved C-21-voice_quality: 5954 rows
-2025-10-06 16:35:56,851 - INFO - Saved C-22-voice_quality: 5955 rows
-2025-10-06 16:36:56,073 - INFO - Saved C-23-voice_quality: 5955 rows
-2025-10-06 16:37:32,080 - INFO - Saved C-24-voice_quality: 5954 rows
-2025-10-06 16:38:12,521 - INFO - Saved C-25-voice_quality: 5955 rows
-2025-10-06 16:39:01,680 - INFO - Saved C-26-voice_quality: 5955 rows
-2025-10-06 16:39:35,885 - INFO - Saved C-31-voice_quality: 5954 rows
-2025-10-06 16:40:17,816 - INFO - Saved C-32-voice_quality: 5955 rows
-2025-10-06 16:41:08,025 - INFO - Saved C-33-voice_quality: 5955 rows
-2025-10-06 16:41:41,771 - INFO - Saved C-34-voice_quality: 5954 rows
-2025-10-06 16:42:23,734 - INFO - Saved C-35-voice_quality: 5955 rows
-2025-10-06 16:43:13,838 - INFO - Saved C-36-voice_quality: 5955 rows
-2025-10-06 16:43:48,009 - INFO - Saved C-41-voice_quality: 5954 rows
-2025-10-06 16:44:29,703 - INFO - Saved C-42-voice_quality: 5953 rows
-2025-10-06 16:45:19,370 - INFO - Saved C-43-voice_quality: 5953 rows
-2025-10-06 16:46:40,413 - INFO - Saved C-51-voice_quality: 11908 rows
-2025-10-06 16:48:58,444 - INFO - Saved C-52-voice_quality: 17862 rows
-2025-10-06 16:52:17,639 - INFO - Saved C-53-voice_quality: 23816 rows
-2025-10-06 16:53:39,409 - INFO - Saved C-54-voice_quality: 11908 rows
-2025-10-06 16:55:56,823 - INFO - Saved C-55-voice_quality: 17862 rows
-2025-10-06 16:59:11,784 - INFO - Saved C-56-voice_quality: 23816 rows
-2025-10-06 17:01:05,472 - INFO - Saved C-57-voice_quality: 11908 rows
-2025-10-06 17:04:30,564 - INFO - Saved C-58-voice_quality: 17862 rows
-2025-10-06 17:09:28,994 - INFO - Saved C-59-voice_quality: 23816 rows
-2025-10-06 17:10:52,432 - INFO - Saved C-61-voice_quality: 11908 rows
-2025-10-06 17:13:14,246 - INFO - Saved C-62-voice_quality: 17862 rows
-2025-10-06 17:16:33,707 - INFO - Saved C-63-voice_quality: 23816 rows
-2025-10-06 17:17:55,035 - INFO - Saved C-64-voice_quality: 11908 rows
-2025-10-06 17:20:12,061 - INFO - Saved C-65-voice_quality: 17862 rows
-2025-10-06 17:23:26,655 - INFO - Saved C-66-voice_quality: 23816 rows
-2025-10-06 17:24:50,283 - INFO - Saved C-71-voice_quality: 11908 rows
-2025-10-06 17:27:11,284 - INFO - Saved C-72-voice_quality: 17862 rows
-2025-10-06 17:30:29,950 - INFO - Saved C-73-voice_quality: 23816 rows
-2025-10-06 17:31:50,887 - INFO - Saved C-74-voice_quality: 11908 rows
-2025-10-06 17:34:06,306 - INFO - Saved C-75-voice_quality: 17862 rows
-2025-10-06 17:37:17,723 - INFO - Saved C-76-voice_quality: 23816 rows
-2025-10-06 17:38:40,039 - INFO - Saved C-81-voice_quality: 11908 rows
-2025-10-06 17:40:59,010 - INFO - Saved C-82-voice_quality: 17862 rows
-2025-10-06 17:44:13,663 - INFO - Saved C-83-voice_quality: 23816 rows
-2025-10-06 17:45:35,979 - INFO - Saved C-84-voice_quality: 11908 rows
-2025-10-06 17:47:54,148 - INFO - Saved C-85-voice_quality: 17862 rows
-2025-10-06 17:51:08,056 - INFO - Saved C-86-voice_quality: 23816 rows
-2025-10-06 17:52:31,224 - INFO - Saved C-91-voice_quality: 11910 rows
-2025-10-06 17:54:50,284 - INFO - Saved C-92-voice_quality: 17862 rows
-2025-10-06 17:58:06,505 - INFO - Saved C-93-voice_quality: 23818 rows
-2025-10-06 17:58:21,098 - INFO - Saved O-01-voice_quality: 845 rows
-2025-10-06 17:58:46,991 - INFO - Saved O-02-voice_quality: 5954 rows
-2025-10-06 17:58:59,733 - INFO - Saved O-03-voice_quality: 1920 rows
-2025-10-06 17:59:02,978 - INFO - Saved O-04-voice_quality: 362 rows
-2025-10-06 17:59:10,989 - INFO - Saved O-05-voice_quality: 336 rows
-2025-10-06 17:59:24,366 - INFO - Saved R-01-voice_quality: 845 rows
-2025-10-06 17:59:36,960 - INFO - Saved R-02-voice_quality: 846 rows
-2025-10-06 17:59:48,672 - INFO - Saved R-03-voice_quality: 845 rows
-2025-10-06 18:00:02,085 - INFO - Saved R-04-voice_quality: 845 rows
-2025-10-06 18:00:14,683 - INFO - Saved R-05-voice_quality: 846 rows
-2025-10-06 18:00:26,345 - INFO - Saved R-06-voice_quality: 845 rows
-2025-10-06 18:00:40,962 - INFO - Saved R-07-voice_quality: 845 rows
-2025-10-06 18:00:55,831 - INFO - Saved R-08-voice_quality: 846 rows
-2025-10-06 18:01:11,219 - INFO - Saved R-09-voice_quality: 845 rows
-2025-10-06 18:01:24,467 - INFO - Saved R-11-voice_quality: 845 rows
-2025-10-06 18:01:37,239 - INFO - Saved R-12-voice_quality: 846 rows
-2025-10-06 18:01:48,912 - INFO - Saved R-13-voice_quality: 845 rows
-2025-10-06 18:02:02,449 - INFO - Saved R-14-voice_quality: 845 rows
-2025-10-06 18:02:15,029 - INFO - Saved R-15-voice_quality: 846 rows
-2025-10-06 18:02:26,512 - INFO - Saved R-16-voice_quality: 845 rows
-2025-10-06 18:02:39,662 - INFO - Saved R-21-voice_quality: 846 rows
-2025-10-06 18:02:52,108 - INFO - Saved R-22-voice_quality: 845 rows
-2025-10-06 18:03:03,713 - INFO - Saved R-23-voice_quality: 845 rows
-2025-10-06 18:03:16,797 - INFO - Saved R-24-voice_quality: 846 rows
-2025-10-06 18:03:29,548 - INFO - Saved R-25-voice_quality: 845 rows
-2025-10-06 18:03:41,688 - INFO - Saved R-26-voice_quality: 845 rows
-2025-10-06 18:03:54,925 - INFO - Saved R-31-voice_quality: 846 rows
-2025-10-06 18:04:07,624 - INFO - Saved R-32-voice_quality: 845 rows
-2025-10-06 18:04:19,398 - INFO - Saved R-33-voice_quality: 845 rows
-2025-10-06 18:04:32,590 - INFO - Saved R-34-voice_quality: 846 rows
-2025-10-06 18:04:45,296 - INFO - Saved R-35-voice_quality: 845 rows
-2025-10-06 18:04:57,203 - INFO - Saved R-36-voice_quality: 845 rows
-2025-10-06 18:05:10,474 - INFO - Saved R-41-voice_quality: 846 rows
-2025-10-06 18:05:22,865 - INFO - Saved R-42-voice_quality: 847 rows
-2025-10-06 18:05:34,834 - INFO - Saved R-43-voice_quality: 843 rows
-2025-10-06 18:05:58,233 - INFO - Saved R-51-voice_quality: 1690 rows
-2025-10-06 18:06:30,951 - INFO - Saved R-52-voice_quality: 2535 rows
-2025-10-06 18:07:11,646 - INFO - Saved R-53-voice_quality: 3380 rows
-2025-10-06 18:07:34,113 - INFO - Saved R-54-voice_quality: 1690 rows
-2025-10-06 18:08:04,672 - INFO - Saved R-55-voice_quality: 2535 rows
-2025-10-06 18:08:42,857 - INFO - Saved R-56-voice_quality: 3380 rows
-2025-10-06 18:09:11,561 - INFO - Saved R-57-voice_quality: 1690 rows
-2025-10-06 18:09:52,275 - INFO - Saved R-58-voice_quality: 2535 rows
-2025-10-06 18:10:46,161 - INFO - Saved R-59-voice_quality: 3380 rows
-2025-10-06 18:11:09,115 - INFO - Saved R-61-voice_quality: 1690 rows
-2025-10-06 18:11:40,743 - INFO - Saved R-62-voice_quality: 2535 rows
-2025-10-06 18:12:20,602 - INFO - Saved R-63-voice_quality: 3380 rows
-2025-10-06 18:12:43,196 - INFO - Saved R-64-voice_quality: 1690 rows
-2025-10-06 18:13:14,607 - INFO - Saved R-65-voice_quality: 2535 rows
-2025-10-06 18:13:54,739 - INFO - Saved R-66-voice_quality: 3380 rows
-2025-10-06 18:14:20,968 - INFO - Saved R-71-voice_quality: 1691 rows
-2025-10-06 18:14:54,316 - INFO - Saved R-72-voice_quality: 2535 rows
-2025-10-06 18:15:36,015 - INFO - Saved R-73-voice_quality: 3381 rows
-2025-10-06 18:15:59,091 - INFO - Saved R-74-voice_quality: 1691 rows
-2025-10-06 18:16:29,577 - INFO - Saved R-75-voice_quality: 2535 rows
-2025-10-06 18:17:07,631 - INFO - Saved R-76-voice_quality: 3381 rows
-2025-10-06 18:17:30,299 - INFO - Saved R-81-voice_quality: 1691 rows
-2025-10-06 18:18:01,213 - INFO - Saved R-82-voice_quality: 2535 rows
-2025-10-06 18:18:39,743 - INFO - Saved R-83-voice_quality: 3381 rows
-2025-10-06 18:19:02,645 - INFO - Saved R-84-voice_quality: 1691 rows
-2025-10-06 18:19:33,684 - INFO - Saved R-85-voice_quality: 2535 rows
-2025-10-06 18:20:12,645 - INFO - Saved R-86-voice_quality: 3381 rows
-2025-10-06 18:20:35,432 - INFO - Saved R-91-voice_quality: 1689 rows
-2025-10-06 18:21:07,218 - INFO - Saved R-92-voice_quality: 2537 rows
-2025-10-06 18:21:46,274 - INFO - Saved R-93-voice_quality: 3381 rows
-2025-10-06 18:21:57,079 - INFO - Saved S-01-voice_quality: 845 rows
-2025-10-06 18:22:06,991 - INFO - Saved S-02-voice_quality: 845 rows
-2025-10-06 18:22:23,115 - INFO - Saved S-03-voice_quality: 845 rows
-2025-10-06 18:22:33,886 - INFO - Saved S-04-voice_quality: 845 rows
-2025-10-06 18:22:43,836 - INFO - Saved S-05-voice_quality: 845 rows
-2025-10-06 18:23:45,066 - INFO - Saved S-06-voice_quality: 5954 rows
-2025-10-06 18:24:44,736 - INFO - Saved S-07-voice_quality: 5954 rows
-2025-10-06 18:24:55,517 - INFO - Saved S-08-voice_quality: 846 rows
-2025-10-06 18:25:06,005 - INFO - Saved S-09-voice_quality: 846 rows
-2025-10-06 18:26:06,609 - INFO - Saved S-10-voice_quality: 5954 rows
-2025-10-06 18:27:05,140 - INFO - Saved S-11-voice_quality: 5954 rows
-2025-10-06 18:27:15,802 - INFO - Saved S-12-voice_quality: 846 rows
-2025-10-06 18:27:26,480 - INFO - Saved S-13-voice_quality: 846 rows
-2025-10-06 18:28:26,231 - INFO - Saved S-14-voice_quality: 5954 rows
-2025-10-06 18:29:26,223 - INFO - Saved S-15-voice_quality: 5954 rows
-2025-10-06 18:29:37,126 - INFO - Saved S-16-voice_quality: 844 rows
-2025-10-06 18:30:37,331 - INFO - Saved S-17-voice_quality: 5956 rows
-2025-10-06 18:30:37,331 - INFO - Starting [3/4]Spectral
-2025-10-06 18:31:18,401 - INFO - Saved C-01-spectral: 5955 rows
-2025-10-06 18:32:01,596 - INFO - Saved C-02-spectral: 5954 rows
-2025-10-06 18:32:50,553 - INFO - Saved C-03-spectral: 5955 rows
-2025-10-06 18:33:27,455 - INFO - Saved C-04-spectral: 5955 rows
-2025-10-06 18:34:10,264 - INFO - Saved C-05-spectral: 5954 rows
-2025-10-06 18:34:57,476 - INFO - Saved C-06-spectral: 5955 rows
-2025-10-06 18:35:35,430 - INFO - Saved C-07-spectral: 5955 rows
-2025-10-06 18:36:19,858 - INFO - Saved C-08-spectral: 5954 rows
-2025-10-06 18:37:10,332 - INFO - Saved C-09-spectral: 5955 rows
-2025-10-06 18:37:46,877 - INFO - Saved C-11-spectral: 5955 rows
-2025-10-06 18:38:28,931 - INFO - Saved C-12-spectral: 5954 rows
-2025-10-06 18:39:16,582 - INFO - Saved C-13-spectral: 5955 rows
-2025-10-06 18:39:52,265 - INFO - Saved C-14-spectral: 5955 rows
-2025-10-06 18:40:33,999 - INFO - Saved C-15-spectral: 5954 rows
-2025-10-06 18:41:21,776 - INFO - Saved C-16-spectral: 5955 rows
-2025-10-06 18:41:58,858 - INFO - Saved C-21-spectral: 5954 rows
-2025-10-06 18:42:41,807 - INFO - Saved C-22-spectral: 5955 rows
-2025-10-06 18:43:30,222 - INFO - Saved C-23-spectral: 5955 rows
-2025-10-06 18:44:06,893 - INFO - Saved C-24-spectral: 5954 rows
-2025-10-06 18:44:47,881 - INFO - Saved C-25-spectral: 5955 rows
-2025-10-06 18:45:34,707 - INFO - Saved C-26-spectral: 5955 rows
-2025-10-06 18:46:11,154 - INFO - Saved C-31-spectral: 5954 rows
-2025-10-06 18:46:53,212 - INFO - Saved C-32-spectral: 5955 rows
-2025-10-06 18:47:41,272 - INFO - Saved C-33-spectral: 5955 rows
-2025-10-06 18:48:18,383 - INFO - Saved C-34-spectral: 5954 rows
-2025-10-06 18:49:00,028 - INFO - Saved C-35-spectral: 5955 rows
-2025-10-06 18:49:47,529 - INFO - Saved C-36-spectral: 5955 rows
-2025-10-06 18:50:24,952 - INFO - Saved C-41-spectral: 5954 rows
-2025-10-06 18:51:06,648 - INFO - Saved C-42-spectral: 5953 rows
-2025-10-06 18:51:53,347 - INFO - Saved C-43-spectral: 5953 rows
-2025-10-06 18:53:07,628 - INFO - Saved C-51-spectral: 11908 rows
-2025-10-06 18:54:59,668 - INFO - Saved C-52-spectral: 17862 rows
-2025-10-06 18:57:28,703 - INFO - Saved C-53-spectral: 23816 rows
-2025-10-06 18:58:39,566 - INFO - Saved C-54-spectral: 11908 rows
-2025-10-06 19:00:30,754 - INFO - Saved C-55-spectral: 17862 rows
-2025-10-06 19:03:00,320 - INFO - Saved C-56-spectral: 23816 rows
-2025-10-06 19:04:15,237 - INFO - Saved C-57-spectral: 11908 rows
-2025-10-06 19:06:15,414 - INFO - Saved C-58-spectral: 17862 rows
-2025-10-06 19:09:00,865 - INFO - Saved C-59-spectral: 23816 rows
-2025-10-06 19:10:12,857 - INFO - Saved C-61-spectral: 11908 rows
-2025-10-06 19:12:03,812 - INFO - Saved C-62-spectral: 17862 rows
-2025-10-06 19:14:33,690 - INFO - Saved C-63-spectral: 23816 rows
-2025-10-06 19:15:43,575 - INFO - Saved C-64-spectral: 11908 rows
-2025-10-06 19:17:33,252 - INFO - Saved C-65-spectral: 17862 rows
-2025-10-06 19:20:03,151 - INFO - Saved C-66-spectral: 23816 rows
-2025-10-06 19:21:14,956 - INFO - Saved C-71-spectral: 11908 rows
-2025-10-06 19:23:10,999 - INFO - Saved C-72-spectral: 17862 rows
-2025-10-06 19:25:48,994 - INFO - Saved C-73-spectral: 23816 rows
-2025-10-06 19:27:02,433 - INFO - Saved C-74-spectral: 11908 rows
-2025-10-06 19:28:56,987 - INFO - Saved C-75-spectral: 17862 rows
-2025-10-06 19:31:34,766 - INFO - Saved C-76-spectral: 23816 rows
-2025-10-06 19:32:48,548 - INFO - Saved C-81-spectral: 11908 rows
-2025-10-06 19:34:45,156 - INFO - Saved C-82-spectral: 17862 rows
-2025-10-06 19:37:21,828 - INFO - Saved C-83-spectral: 23816 rows
-2025-10-06 19:38:36,532 - INFO - Saved C-84-spectral: 11908 rows
-2025-10-06 19:40:34,318 - INFO - Saved C-85-spectral: 17862 rows
-2025-10-06 19:43:16,499 - INFO - Saved C-86-spectral: 23816 rows
-2025-10-06 19:44:30,789 - INFO - Saved C-91-spectral: 11910 rows
-2025-10-06 19:46:27,743 - INFO - Saved C-92-spectral: 17862 rows
-2025-10-06 19:49:08,098 - INFO - Saved C-93-spectral: 23818 rows
-2025-10-06 19:49:21,018 - INFO - Saved O-01-spectral: 845 rows
-2025-10-06 19:49:50,667 - INFO - Saved O-02-spectral: 5954 rows
-2025-10-06 19:50:06,581 - INFO - Saved O-03-spectral: 1920 rows
-2025-10-06 19:50:12,722 - INFO - Saved O-04-spectral: 362 rows
-2025-10-06 19:50:19,582 - INFO - Saved O-05-spectral: 336 rows
-2025-10-06 19:50:32,867 - INFO - Saved R-01-spectral: 845 rows
-2025-10-06 19:50:46,576 - INFO - Saved R-02-spectral: 846 rows
-2025-10-06 19:51:00,506 - INFO - Saved R-03-spectral: 845 rows
-2025-10-06 19:51:14,015 - INFO - Saved R-04-spectral: 845 rows
-2025-10-06 19:51:27,841 - INFO - Saved R-05-spectral: 846 rows
-2025-10-06 19:51:41,698 - INFO - Saved R-06-spectral: 845 rows
-2025-10-06 19:51:54,893 - INFO - Saved R-07-spectral: 845 rows
-2025-10-06 19:52:08,920 - INFO - Saved R-08-spectral: 846 rows
-2025-10-06 19:52:23,274 - INFO - Saved R-09-spectral: 845 rows
-2025-10-06 19:52:36,826 - INFO - Saved R-11-spectral: 845 rows
-2025-10-06 19:52:51,711 - INFO - Saved R-12-spectral: 846 rows
-2025-10-06 19:53:05,941 - INFO - Saved R-13-spectral: 845 rows
-2025-10-06 19:53:20,007 - INFO - Saved R-14-spectral: 845 rows
-2025-10-06 19:53:34,418 - INFO - Saved R-15-spectral: 846 rows
-2025-10-06 19:53:49,293 - INFO - Saved R-16-spectral: 845 rows
-2025-10-06 19:54:03,669 - INFO - Saved R-21-spectral: 846 rows
-2025-10-06 19:54:17,664 - INFO - Saved R-22-spectral: 845 rows
-2025-10-06 19:54:33,482 - INFO - Saved R-23-spectral: 845 rows
-2025-10-06 19:54:48,239 - INFO - Saved R-24-spectral: 846 rows
-2025-10-06 19:55:04,897 - INFO - Saved R-25-spectral: 845 rows
-2025-10-06 19:55:21,114 - INFO - Saved R-26-spectral: 845 rows
-2025-10-06 19:55:35,851 - INFO - Saved R-31-spectral: 846 rows
-2025-10-06 19:55:51,185 - INFO - Saved R-32-spectral: 845 rows
-2025-10-06 19:56:07,002 - INFO - Saved R-33-spectral: 845 rows
-2025-10-06 19:56:21,816 - INFO - Saved R-34-spectral: 846 rows
-2025-10-06 19:56:37,932 - INFO - Saved R-35-spectral: 845 rows
-2025-10-06 19:56:54,077 - INFO - Saved R-36-spectral: 845 rows
-2025-10-06 19:57:08,823 - INFO - Saved R-41-spectral: 846 rows
-2025-10-06 19:57:23,972 - INFO - Saved R-42-spectral: 847 rows
-2025-10-06 19:57:39,856 - INFO - Saved R-43-spectral: 843 rows
-2025-10-06 19:58:02,891 - INFO - Saved R-51-spectral: 1690 rows
-2025-10-06 19:58:33,099 - INFO - Saved R-52-spectral: 2535 rows
-2025-10-06 19:59:09,413 - INFO - Saved R-53-spectral: 3380 rows
-2025-10-06 19:59:32,294 - INFO - Saved R-54-spectral: 1690 rows
-2025-10-06 20:00:02,225 - INFO - Saved R-55-spectral: 2535 rows
-2025-10-06 20:00:38,925 - INFO - Saved R-56-spectral: 3380 rows
-2025-10-06 20:01:02,459 - INFO - Saved R-57-spectral: 1690 rows
-2025-10-06 20:01:30,431 - INFO - Saved R-58-spectral: 2535 rows
-2025-10-06 20:02:04,834 - INFO - Saved R-59-spectral: 3380 rows
-2025-10-06 20:02:26,206 - INFO - Saved R-61-spectral: 1690 rows
-2025-10-06 20:02:53,514 - INFO - Saved R-62-spectral: 2535 rows
-2025-10-06 20:03:27,270 - INFO - Saved R-63-spectral: 3380 rows
-2025-10-06 20:03:48,291 - INFO - Saved R-64-spectral: 1690 rows
-2025-10-06 20:04:15,244 - INFO - Saved R-65-spectral: 2535 rows
-2025-10-06 20:04:48,700 - INFO - Saved R-66-spectral: 3380 rows
-2025-10-06 20:05:09,385 - INFO - Saved R-71-spectral: 1691 rows
-2025-10-06 20:05:36,762 - INFO - Saved R-72-spectral: 2535 rows
-2025-10-06 20:06:10,415 - INFO - Saved R-73-spectral: 3381 rows
-2025-10-06 20:06:31,701 - INFO - Saved R-74-spectral: 1691 rows
-2025-10-06 20:06:58,314 - INFO - Saved R-75-spectral: 2535 rows
-2025-10-06 20:07:30,897 - INFO - Saved R-76-spectral: 3381 rows
-2025-10-06 20:07:52,129 - INFO - Saved R-81-spectral: 1691 rows
-2025-10-06 20:08:19,255 - INFO - Saved R-82-spectral: 2535 rows
-2025-10-06 20:08:52,205 - INFO - Saved R-83-spectral: 3381 rows
-2025-10-06 20:09:13,239 - INFO - Saved R-84-spectral: 1691 rows
-2025-10-06 20:09:40,230 - INFO - Saved R-85-spectral: 2535 rows
-2025-10-06 20:10:13,111 - INFO - Saved R-86-spectral: 3381 rows
-2025-10-06 20:10:34,191 - INFO - Saved R-91-spectral: 1689 rows
-2025-10-06 20:11:01,899 - INFO - Saved R-92-spectral: 2537 rows
-2025-10-06 20:11:35,118 - INFO - Saved R-93-spectral: 3381 rows
-2025-10-06 20:11:49,532 - INFO - Saved S-01-spectral: 845 rows
-2025-10-06 20:12:03,342 - INFO - Saved S-02-spectral: 845 rows
-2025-10-06 20:12:18,306 - INFO - Saved S-03-spectral: 845 rows
-2025-10-06 20:12:32,573 - INFO - Saved S-04-spectral: 845 rows
-2025-10-06 20:12:46,351 - INFO - Saved S-05-spectral: 845 rows
-2025-10-06 20:13:39,796 - INFO - Saved S-06-spectral: 5954 rows
-2025-10-06 20:14:32,249 - INFO - Saved S-07-spectral: 5954 rows
-2025-10-06 20:14:46,608 - INFO - Saved S-08-spectral: 846 rows
-2025-10-06 20:15:00,874 - INFO - Saved S-09-spectral: 846 rows
-2025-10-06 20:15:54,064 - INFO - Saved S-10-spectral: 5954 rows
-2025-10-06 20:16:46,522 - INFO - Saved S-11-spectral: 5954 rows
-2025-10-06 20:17:01,025 - INFO - Saved S-12-spectral: 846 rows
-2025-10-06 20:17:15,696 - INFO - Saved S-13-spectral: 846 rows
-2025-10-06 20:18:08,810 - INFO - Saved S-14-spectral: 5954 rows
-2025-10-06 20:19:01,857 - INFO - Saved S-15-spectral: 5954 rows
-2025-10-06 20:19:16,207 - INFO - Saved S-16-spectral: 844 rows
-2025-10-06 20:20:08,764 - INFO - Saved S-17-spectral: 5956 rows
-2025-10-06 20:20:08,765 - INFO - Starting [4/4]Formant
-2025-10-06 20:21:34,831 - INFO - Saved C-01-formant: 5955 rows
-2025-10-06 20:23:01,072 - INFO - Saved C-02-formant: 5954 rows
-2025-10-06 20:24:31,856 - INFO - Saved C-03-formant: 5955 rows
-2025-10-06 20:25:56,972 - INFO - Saved C-04-formant: 5955 rows
-2025-10-06 20:27:28,468 - INFO - Saved C-05-formant: 5954 rows
-2025-10-06 20:29:06,265 - INFO - Saved C-06-formant: 5955 rows
-2025-10-06 20:30:38,924 - INFO - Saved C-07-formant: 5955 rows
-2025-10-06 20:32:25,549 - INFO - Saved C-08-formant: 5954 rows
-2025-10-06 20:34:05,503 - INFO - Saved C-09-formant: 5955 rows
-2025-10-06 20:35:38,423 - INFO - Saved C-11-formant: 5955 rows
-2025-10-06 20:37:12,489 - INFO - Saved C-12-formant: 5954 rows
-2025-10-06 20:38:51,405 - INFO - Saved C-13-formant: 5955 rows
-2025-10-06 20:40:29,995 - INFO - Saved C-14-formant: 5955 rows
-2025-10-06 20:42:06,910 - INFO - Saved C-15-formant: 5954 rows
-2025-10-06 20:43:46,950 - INFO - Saved C-16-formant: 5955 rows
-2025-10-06 20:45:17,905 - INFO - Saved C-21-formant: 5954 rows
-2025-10-06 20:46:52,686 - INFO - Saved C-22-formant: 5955 rows
-2025-10-06 20:48:31,749 - INFO - Saved C-23-formant: 5955 rows
-2025-10-06 20:50:06,086 - INFO - Saved C-24-formant: 5954 rows
-2025-10-06 20:51:40,067 - INFO - Saved C-25-formant: 5955 rows
-2025-10-06 20:53:16,058 - INFO - Saved C-26-formant: 5955 rows
-2025-10-06 20:54:48,469 - INFO - Saved C-31-formant: 5954 rows
-2025-10-06 20:56:24,848 - INFO - Saved C-32-formant: 5955 rows
-2025-10-06 20:58:03,989 - INFO - Saved C-33-formant: 5955 rows
-2025-10-06 20:59:38,667 - INFO - Saved C-34-formant: 5954 rows
-2025-10-06 21:01:14,904 - INFO - Saved C-35-formant: 5955 rows
-2025-10-06 21:02:52,263 - INFO - Saved C-36-formant: 5955 rows
-2025-10-06 21:04:26,941 - INFO - Saved C-41-formant: 5954 rows
-2025-10-06 21:06:04,494 - INFO - Saved C-42-formant: 5953 rows
-2025-10-06 21:07:47,881 - INFO - Saved C-43-formant: 5953 rows
-2025-10-06 21:10:55,046 - INFO - Saved C-51-formant: 11908 rows
-2025-10-06 21:15:48,031 - INFO - Saved C-52-formant: 17862 rows
-2025-10-06 21:22:53,160 - INFO - Saved C-53-formant: 23816 rows
-2025-10-06 21:26:10,029 - INFO - Saved C-54-formant: 11908 rows
-2025-10-06 21:30:47,895 - INFO - Saved C-55-formant: 17862 rows
-2025-10-06 21:37:05,495 - INFO - Saved C-56-formant: 23816 rows
-2025-10-06 21:40:21,226 - INFO - Saved C-57-formant: 11908 rows
-2025-10-06 21:45:15,410 - INFO - Saved C-58-formant: 17862 rows
-2025-10-06 21:52:05,424 - INFO - Saved C-59-formant: 23816 rows
-2025-10-06 21:55:17,870 - INFO - Saved C-61-formant: 11908 rows
-2025-10-06 22:00:18,522 - INFO - Saved C-62-formant: 17862 rows
-2025-10-06 22:06:40,766 - INFO - Saved C-63-formant: 23816 rows
-2025-10-06 22:09:39,726 - INFO - Saved C-64-formant: 11908 rows
-2025-10-06 22:14:35,736 - INFO - Saved C-65-formant: 17862 rows
-2025-10-06 22:20:56,520 - INFO - Saved C-66-formant: 23816 rows
-2025-10-06 22:24:06,968 - INFO - Saved C-71-formant: 11908 rows
-2025-10-06 22:29:01,720 - INFO - Saved C-72-formant: 17862 rows
-2025-10-06 22:35:30,491 - INFO - Saved C-73-formant: 23816 rows
-2025-10-06 22:38:36,999 - INFO - Saved C-74-formant: 11908 rows
-2025-10-06 22:43:20,769 - INFO - Saved C-75-formant: 17862 rows
-2025-10-06 22:49:35,867 - INFO - Saved C-76-formant: 23816 rows
-2025-10-06 22:52:37,735 - INFO - Saved C-81-formant: 11908 rows
-2025-10-06 22:57:10,800 - INFO - Saved C-82-formant: 17862 rows
-2025-10-06 23:03:26,418 - INFO - Saved C-83-formant: 23816 rows
-2025-10-06 23:06:26,509 - INFO - Saved C-84-formant: 11908 rows
-2025-10-06 23:11:11,708 - INFO - Saved C-85-formant: 17862 rows
-2025-10-06 23:17:20,517 - INFO - Saved C-86-formant: 23816 rows
-2025-10-06 23:20:18,011 - INFO - Saved C-91-formant: 11910 rows
-2025-10-06 23:24:54,961 - INFO - Saved C-92-formant: 17862 rows
-2025-10-06 23:31:05,097 - INFO - Saved C-93-formant: 23818 rows
-2025-10-06 23:31:24,519 - INFO - Saved O-01-formant: 845 rows
-2025-10-06 23:32:50,216 - INFO - Saved O-02-formant: 5954 rows
-2025-10-06 23:33:21,207 - INFO - Saved O-03-formant: 1920 rows
-2025-10-06 23:33:28,611 - INFO - Saved O-04-formant: 362 rows
-2025-10-06 23:33:38,830 - INFO - Saved O-05-formant: 336 rows
-2025-10-06 23:33:58,141 - INFO - Saved R-01-formant: 845 rows
-2025-10-06 23:34:17,659 - INFO - Saved R-02-formant: 846 rows
-2025-10-06 23:34:35,615 - INFO - Saved R-03-formant: 845 rows
-2025-10-06 23:34:54,223 - INFO - Saved R-04-formant: 845 rows
-2025-10-06 23:35:12,737 - INFO - Saved R-05-formant: 846 rows
-2025-10-06 23:35:33,515 - INFO - Saved R-06-formant: 845 rows
-2025-10-06 23:35:53,212 - INFO - Saved R-07-formant: 845 rows
-2025-10-06 23:36:12,098 - INFO - Saved R-08-formant: 846 rows
-2025-10-06 23:36:30,274 - INFO - Saved R-09-formant: 845 rows
-2025-10-06 23:36:47,763 - INFO - Saved R-11-formant: 845 rows
-2025-10-06 23:37:05,189 - INFO - Saved R-12-formant: 846 rows
-2025-10-06 23:37:22,598 - INFO - Saved R-13-formant: 845 rows
-2025-10-06 23:37:41,974 - INFO - Saved R-14-formant: 845 rows
-2025-10-06 23:37:59,166 - INFO - Saved R-15-formant: 846 rows
-2025-10-06 23:38:16,504 - INFO - Saved R-16-formant: 845 rows
-2025-10-06 23:38:34,223 - INFO - Saved R-21-formant: 846 rows
-2025-10-06 23:38:53,343 - INFO - Saved R-22-formant: 845 rows
-2025-10-06 23:39:12,112 - INFO - Saved R-23-formant: 845 rows
-2025-10-06 23:39:30,763 - INFO - Saved R-24-formant: 846 rows
-2025-10-06 23:39:48,523 - INFO - Saved R-25-formant: 845 rows
-2025-10-06 23:40:06,662 - INFO - Saved R-26-formant: 845 rows
-2025-10-06 23:40:23,499 - INFO - Saved R-31-formant: 846 rows
-2025-10-06 23:40:40,667 - INFO - Saved R-32-formant: 845 rows
-2025-10-06 23:40:58,462 - INFO - Saved R-33-formant: 845 rows
-2025-10-06 23:41:15,564 - INFO - Saved R-34-formant: 846 rows
-2025-10-06 23:41:33,224 - INFO - Saved R-35-formant: 845 rows
-2025-10-06 23:41:50,605 - INFO - Saved R-36-formant: 845 rows
-2025-10-06 23:42:07,025 - INFO - Saved R-41-formant: 846 rows
-2025-10-06 23:42:23,641 - INFO - Saved R-42-formant: 847 rows
-2025-10-06 23:42:41,622 - INFO - Saved R-43-formant: 843 rows
-2025-10-06 23:43:17,179 - INFO - Saved R-51-formant: 1690 rows
-2025-10-06 23:44:04,939 - INFO - Saved R-52-formant: 2535 rows
-2025-10-06 23:45:07,167 - INFO - Saved R-53-formant: 3380 rows
-2025-10-06 23:45:39,888 - INFO - Saved R-54-formant: 1690 rows
-2025-10-06 23:46:27,967 - INFO - Saved R-55-formant: 2535 rows
-2025-10-06 23:47:30,797 - INFO - Saved R-56-formant: 3380 rows
-2025-10-06 23:48:07,175 - INFO - Saved R-57-formant: 1690 rows
-2025-10-06 23:48:54,409 - INFO - Saved R-58-formant: 2535 rows
-2025-10-06 23:49:53,738 - INFO - Saved R-59-formant: 3380 rows
-2025-10-06 23:50:26,647 - INFO - Saved R-61-formant: 1690 rows
-2025-10-06 23:51:14,044 - INFO - Saved R-62-formant: 2535 rows
-2025-10-06 23:52:15,461 - INFO - Saved R-63-formant: 3380 rows
-2025-10-06 23:52:48,795 - INFO - Saved R-64-formant: 1690 rows
-2025-10-06 23:53:36,421 - INFO - Saved R-65-formant: 2535 rows
-2025-10-06 23:54:38,179 - INFO - Saved R-66-formant: 3380 rows
-2025-10-06 23:55:12,659 - INFO - Saved R-71-formant: 1691 rows
-2025-10-06 23:56:01,154 - INFO - Saved R-72-formant: 2535 rows
-2025-10-06 23:57:02,593 - INFO - Saved R-73-formant: 3381 rows
-2025-10-06 23:57:37,963 - INFO - Saved R-74-formant: 1691 rows
-2025-10-06 23:58:25,818 - INFO - Saved R-75-formant: 2535 rows
-2025-10-06 23:59:27,315 - INFO - Saved R-76-formant: 3381 rows
-2025-10-07 00:00:01,472 - INFO - Saved R-81-formant: 1691 rows
-2025-10-07 00:00:50,527 - INFO - Saved R-82-formant: 2535 rows
-2025-10-07 00:01:54,418 - INFO - Saved R-83-formant: 3381 rows
-2025-10-07 00:02:28,651 - INFO - Saved R-84-formant: 1691 rows
-2025-10-07 00:03:15,314 - INFO - Saved R-85-formant: 2535 rows
-2025-10-07 00:04:18,382 - INFO - Saved R-86-formant: 3381 rows
-2025-10-07 00:04:52,670 - INFO - Saved R-91-formant: 1689 rows
-2025-10-07 00:05:40,392 - INFO - Saved R-92-formant: 2537 rows
-2025-10-07 00:06:43,561 - INFO - Saved R-93-formant: 3381 rows
-2025-10-07 00:07:01,046 - INFO - Saved S-01-formant: 845 rows
-2025-10-07 00:07:18,047 - INFO - Saved S-02-formant: 845 rows
-2025-10-07 00:07:38,270 - INFO - Saved S-03-formant: 845 rows
-2025-10-07 00:07:57,238 - INFO - Saved S-04-formant: 845 rows
-2025-10-07 00:08:15,477 - INFO - Saved S-05-formant: 845 rows
-2025-10-07 00:10:02,283 - INFO - Saved S-06-formant: 5954 rows
-2025-10-07 00:11:44,308 - INFO - Saved S-07-formant: 5954 rows
-2025-10-07 00:12:01,609 - INFO - Saved S-08-formant: 846 rows
-2025-10-07 00:12:18,788 - INFO - Saved S-09-formant: 846 rows
-2025-10-07 00:13:59,354 - INFO - Saved S-10-formant: 5954 rows
-2025-10-07 00:15:39,704 - INFO - Saved S-11-formant: 5954 rows
-2025-10-07 00:15:57,393 - INFO - Saved S-12-formant: 846 rows
-2025-10-07 00:16:15,690 - INFO - Saved S-13-formant: 846 rows
-2025-10-07 00:17:54,494 - INFO - Saved S-14-formant: 5954 rows
-2025-10-07 00:19:36,425 - INFO - Saved S-15-formant: 5954 rows
-2025-10-07 00:19:54,029 - INFO - Saved S-16-formant: 844 rows
-2025-10-07 00:21:38,702 - INFO - Saved S-17-formant: 5956 rows
-2025-10-07 00:21:38,705 - INFO - All case features extraction complete.
+2025-10-13 02:56:56,069 - INFO - Starting [1/4]Prosodic
+2025-10-13 02:56:56,094 - INFO - Loaded metadata for case C-01: 10349 rows
+2025-10-13 02:58:41,749 - INFO - Saved C-01-prosodic: 10349 rows
+2025-10-13 02:58:41,783 - INFO - Loaded metadata for case C-02: 13258 rows
+2025-10-13 03:00:50,321 - INFO - Saved C-02-prosodic: 13258 rows
+2025-10-13 03:00:50,368 - INFO - Loaded metadata for case C-03: 16166 rows
+2025-10-13 03:03:21,432 - INFO - Saved C-03-prosodic: 16166 rows
+2025-10-13 03:03:21,501 - INFO - Loaded metadata for case C-04: 26517 rows
+2025-10-13 03:07:36,161 - INFO - Saved C-04-prosodic: 26517 rows
+2025-10-13 03:07:36,270 - INFO - Loaded metadata for case C-05: 45592 rows
+2025-10-13 03:14:43,530 - INFO - Saved C-05-prosodic: 45592 rows
+2025-10-13 03:14:43,676 - INFO - Loaded metadata for case C-06: 64667 rows
+2025-10-13 03:24:24,068 - INFO - Saved C-06-prosodic: 64667 rows
+2025-10-13 03:24:24,096 - INFO - Loaded metadata for case C-07: 10349 rows
+2025-10-13 03:27:03,146 - INFO - Saved C-07-prosodic: 10349 rows
+2025-10-13 03:27:03,185 - INFO - Loaded metadata for case C-08: 13258 rows
+2025-10-13 03:31:03,566 - INFO - Saved C-08-prosodic: 13258 rows
+2025-10-13 03:31:03,630 - INFO - Loaded metadata for case C-09: 16166 rows
+2025-10-13 03:36:31,111 - INFO - Saved C-09-prosodic: 16166 rows
+2025-10-13 03:36:31,179 - INFO - Loaded metadata for case C-10: 26517 rows
+2025-10-13 03:44:41,101 - INFO - Saved C-10-prosodic: 26517 rows
+2025-10-13 03:44:41,206 - INFO - Loaded metadata for case C-11: 45592 rows
+2025-10-13 03:59:56,388 - INFO - Saved C-11-prosodic: 45592 rows
+2025-10-13 03:59:56,545 - INFO - Loaded metadata for case C-12: 64667 rows
+2025-10-13 04:21:41,506 - INFO - Saved C-12-prosodic: 64667 rows
+2025-10-13 04:21:41,533 - INFO - Loaded metadata for case C-13: 10349 rows
+2025-10-13 04:24:11,079 - INFO - Saved C-13-prosodic: 10349 rows
+2025-10-13 04:24:11,116 - INFO - Loaded metadata for case C-14: 13258 rows
+2025-10-13 04:27:44,956 - INFO - Saved C-14-prosodic: 13258 rows
+2025-10-13 04:27:45,007 - INFO - Loaded metadata for case C-15: 16166 rows
+2025-10-13 04:32:27,666 - INFO - Saved C-15-prosodic: 16166 rows
+2025-10-13 04:32:27,731 - INFO - Loaded metadata for case C-16: 26517 rows
+2025-10-13 04:39:30,808 - INFO - Saved C-16-prosodic: 26517 rows
+2025-10-13 04:39:30,900 - INFO - Loaded metadata for case C-17: 45592 rows
+2025-10-13 04:52:24,594 - INFO - Saved C-17-prosodic: 45592 rows
+2025-10-13 04:52:24,740 - INFO - Loaded metadata for case C-18: 64667 rows
+2025-10-13 05:11:08,320 - INFO - Saved C-18-prosodic: 64667 rows
+2025-10-13 05:11:08,342 - INFO - Loaded metadata for case C-19: 10349 rows
+2025-10-13 05:15:26,862 - INFO - Saved C-19-prosodic: 10349 rows
+2025-10-13 05:15:26,904 - INFO - Loaded metadata for case C-20: 13258 rows
+2025-10-13 05:22:41,135 - INFO - Saved C-20-prosodic: 13258 rows
+2025-10-13 05:22:41,200 - INFO - Loaded metadata for case C-21: 16166 rows
+2025-10-13 05:33:00,240 - INFO - Saved C-21-prosodic: 16166 rows
+2025-10-13 05:33:00,302 - INFO - Loaded metadata for case C-22: 26517 rows
+2025-10-13 05:47:39,861 - INFO - Saved C-22-prosodic: 26517 rows
+2025-10-13 05:47:39,971 - INFO - Loaded metadata for case C-23: 45592 rows
+2025-10-13 06:15:17,002 - INFO - Saved C-23-prosodic: 45592 rows
+2025-10-13 06:15:17,179 - INFO - Loaded metadata for case C-24: 64667 rows
+2025-10-13 06:55:49,274 - INFO - Saved C-24-prosodic: 64667 rows
+2025-10-13 06:55:49,313 - INFO - Loaded metadata for case C-25: 10349 rows
+2025-10-13 06:58:01,426 - INFO - Saved C-25-prosodic: 10349 rows
+2025-10-13 06:58:01,473 - INFO - Loaded metadata for case C-26: 13257 rows
+2025-10-13 07:01:03,924 - INFO - Saved C-26-prosodic: 13257 rows
+2025-10-13 07:01:03,976 - INFO - Loaded metadata for case C-27: 16166 rows
+2025-10-13 07:05:00,189 - INFO - Saved C-27-prosodic: 16166 rows
+2025-10-13 07:05:00,275 - INFO - Loaded metadata for case C-28: 26516 rows
+2025-10-13 07:11:03,354 - INFO - Saved C-28-prosodic: 26516 rows
+2025-10-13 07:11:03,487 - INFO - Loaded metadata for case C-29: 45592 rows
+2025-10-13 07:22:15,916 - INFO - Saved C-29-prosodic: 45592 rows
+2025-10-13 07:22:16,130 - INFO - Loaded metadata for case C-30: 64666 rows
+2025-10-13 07:38:18,176 - INFO - Saved C-30-prosodic: 64666 rows
+2025-10-13 07:38:18,213 - INFO - Loaded metadata for case C-31: 10349 rows
+2025-10-13 07:40:24,826 - INFO - Saved C-31-prosodic: 10349 rows
+2025-10-13 07:40:24,870 - INFO - Loaded metadata for case C-32: 13257 rows
+2025-10-13 07:43:13,647 - INFO - Saved C-32-prosodic: 13257 rows
+2025-10-13 07:43:13,710 - INFO - Loaded metadata for case C-33: 16166 rows
+2025-10-13 07:46:49,215 - INFO - Saved C-33-prosodic: 16166 rows
+2025-10-13 07:46:49,316 - INFO - Loaded metadata for case C-34: 26516 rows
+2025-10-13 07:52:24,154 - INFO - Saved C-34-prosodic: 26516 rows
+2025-10-13 07:52:24,282 - INFO - Loaded metadata for case C-35: 45592 rows
+2025-10-13 08:02:29,957 - INFO - Saved C-35-prosodic: 45592 rows
+2025-10-13 08:02:30,132 - INFO - Loaded metadata for case C-36: 64666 rows
+2025-10-13 08:17:18,580 - INFO - Saved C-36-prosodic: 64666 rows
+2025-10-13 08:17:18,609 - INFO - Loaded metadata for case C-37: 10349 rows
+2025-10-13 08:20:17,831 - INFO - Saved C-37-prosodic: 10349 rows
+2025-10-13 08:20:17,882 - INFO - Loaded metadata for case C-38: 13257 rows
+2025-10-13 08:24:55,501 - INFO - Saved C-38-prosodic: 13257 rows
+2025-10-13 08:24:55,557 - INFO - Loaded metadata for case C-39: 16166 rows
+2025-10-13 08:31:15,099 - INFO - Saved C-39-prosodic: 16166 rows
+2025-10-13 08:31:15,190 - INFO - Loaded metadata for case C-40: 26516 rows
+2025-10-13 08:40:44,417 - INFO - Saved C-40-prosodic: 26516 rows
+2025-10-13 08:40:44,539 - INFO - Loaded metadata for case C-41: 45592 rows
+2025-10-13 08:58:21,013 - INFO - Saved C-41-prosodic: 45592 rows
+2025-10-13 08:58:21,194 - INFO - Loaded metadata for case C-42: 64666 rows
+2025-10-13 09:24:11,441 - INFO - Saved C-42-prosodic: 64666 rows
+2025-10-13 09:24:11,487 - INFO - Loaded metadata for case C-43: 10349 rows
+2025-10-13 09:26:48,896 - INFO - Saved C-43-prosodic: 10349 rows
+2025-10-13 09:26:48,931 - INFO - Loaded metadata for case C-44: 13257 rows
+2025-10-13 09:30:41,447 - INFO - Saved C-44-prosodic: 13257 rows
+2025-10-13 09:30:41,499 - INFO - Loaded metadata for case C-45: 16166 rows
+2025-10-13 09:35:49,612 - INFO - Saved C-45-prosodic: 16166 rows
+2025-10-13 09:35:49,704 - INFO - Loaded metadata for case C-46: 26516 rows
+2025-10-13 09:43:41,704 - INFO - Saved C-46-prosodic: 26516 rows
+2025-10-13 09:43:41,821 - INFO - Loaded metadata for case C-47: 45592 rows

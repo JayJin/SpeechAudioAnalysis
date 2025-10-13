@@ -2,11 +2,11 @@
   "data": {
     "real_metadata_path": "data/real_audio_metadata.csv",
     "synthetic_metadata_path": "data/synthetic_audio_metadata.csv",
-    "audio_base_path": "data/audio"
+    "audio_base_path": "data/datasets/target"
   },
   "processing": {
     "sample_rate": 22050,
-    "batch_size": 100,
+    "batch_size": 20,
     "cache_features": true
   },
   "features": {

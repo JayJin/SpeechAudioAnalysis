@@ -16,6 +16,35 @@ EMOTION_MAPPING = {
 TARGET_EMOTIONS = set(EMOTION_MAPPING['tess'].values())
 
 class MetadataGenerator:
+    def extract_cosyvoice_metadata(self, folder):
+        metadata_list = []
+        dataset_name = Path(folder).name
+        files = list(Path(folder).glob('*.wav'))
+        print(f"[{dataset_name}] {len(files)} files (COSYVOICE rule)")
+        for wav in files:
+            m = re.match(r'COSYVOICE_(?P<language>[^_]+)_(?P<origin>[^_]+)_(?P<prompt>[^_]+)_(?P<emotion>[^_]+)_(?P<actor>[^.]+)\.wav', wav.name)
+            if not m:
+                print(f"[{dataset_name}] [WARN] Unmatched filename: {wav.name}")
+                continue
+            language = m.group('language')
+            origin = m.group('origin')
+            prompt = m.group('prompt')
+            emotion = m.group('emotion')
+            actor = m.group('actor')
+            metadata_list.append({
+                'filename': wav.name,
+                'file_path': str(wav),
+                'dataset': dataset_name,
+                'language': language,
+                'origin_data': origin,
+                'prompt': prompt,
+                'emotion_raw': emotion,
+                'emotion': emotion,
+                'actor': actor
+            })
+        df = pd.DataFrame(metadata_list)
+        print(f"[{dataset_name}] processed {len(df)} rows (COSYVOICE rule)")
+        return df
     def __init__(self):
         self.emotion_mapping = EMOTION_MAPPING
 
@@ -24,21 +53,27 @@ class MetadataGenerator:
         base = Path(base_path)
 
         if dataset_type == 'ravdess':
-            for d in base.glob('Actor_*'):
-                actor_id = d.name.split('_')[1]
-                for wav in d.glob('*.wav'):
-                    code = wav.stem.split('-')[2]
-                    emo = self.emotion_mapping['ravdess'].get(code)
-                    if emo:
-                        metadata_list.append({
-                            'filename':wav.name,'file_path':str(wav),
-                            'dataset':'ravdess','actor':actor_id,
-                            'emotion_raw':code,'emotion':emo,'language':'en'
-                        })
+            # 폴더 내 바로 wav 파일
+            for wav in base.glob('*.wav'):
+                # 예시: 01-01-01-01-01-01-01.wav
+                parts = wav.stem.split('-')
+                if len(parts) < 3:
+                    continue
+                code = parts[2]
+                emo = self.emotion_mapping['ravdess'].get(code)
+                if emo:
+                    actor_id = parts[6] if len(parts) > 6 else 'unknown'
+                    metadata_list.append({
+                        'filename':wav.name,'file_path':str(wav),
+                        'dataset':'ravdess','actor':actor_id,
+                        'emotion_raw':code,'emotion':emo,'language':'en'
+                    })
 
         elif dataset_type == 'cremad':
             for wav in base.glob('*.wav'):
                 parts = wav.stem.split('_')
+                if len(parts) < 3:
+                    continue
                 code = parts[2]
                 emo = self.emotion_mapping['cremad'].get(code)
                 if emo:
@@ -49,15 +84,15 @@ class MetadataGenerator:
                     })
 
         elif dataset_type == 'tess':
-            # TESS: .../TESS Toronto emotional speech set data/{EMO}_.../*.wav
-            for wav in base.rglob('*.wav'):
-                emo_folder = wav.parent.name.lower()
-                # e.g. 'oaf_angry' -> split '_'[-1] = 'angry'
-                raw = emo_folder.split('_')[-1]
+            for wav in base.glob('*.wav'):
+                # 예시: OAF_bite_neutral.wav, YAF_read_disgust.wav
+                parts = wav.stem.split('_')
+                if len(parts) < 3:
+                    continue
+                raw = parts[2].lower()
                 emo = self.emotion_mapping['tess'].get(raw)
                 if emo:
-                    # actor: from filename prefix before first '_'
-                    actor = wav.stem.split('_')[0]
+                    actor = parts[0]
                     metadata_list.append({
                         'filename':wav.name,'file_path':str(wav),
                         'dataset':'tess','actor':actor,
@@ -65,13 +100,12 @@ class MetadataGenerator:
                     })
 
         elif dataset_type == 'savee':
-            # SAVEE: .../ALL/*.wav, filename 'DC_a01.wav'
-            for wav in base.rglob('*.wav'):
+            for wav in base.glob('*.wav'):
                 parts = wav.stem.lower().split('_')
                 if len(parts)<2: continue
-                actor = parts[0]            # 'dc'
-                code_full = parts[1]        # 'a01'
-                raw = code_full[0]          # 'a'
+                actor = parts[0]
+                code_full = parts[1]
+                raw = code_full[0]
                 emo = self.emotion_mapping['savee'].get(raw)
                 if emo:
                     metadata_list.append({
@@ -81,8 +115,10 @@ class MetadataGenerator:
                     })
 
         elif dataset_type == 'emodb':
-            for wav in base.glob('wav/*.wav'):
-                # EMO-DB: filename e.g. '03a02.wav' emotion at index 2
+            for wav in base.glob('*.wav'):
+                # 예시: 03a02.wav, 15e03.wav 등
+                if len(wav.stem) < 3:
+                    continue
                 raw = wav.stem[2].upper()
                 emo = self.emotion_mapping['emodb'].get(raw)
                 if emo:
@@ -126,25 +162,29 @@ if __name__ == '__main__':
     mg = MetadataGenerator()
     outputs = {}
 
-    # 원본
-    outputs['data/real_audio_metadata_ravdess.csv'] = mg.extract_original_metadata('ravdess', '../datasets/test/ravdess')
-    outputs['data/real_audio_metadata_cremad.csv']  = mg.extract_original_metadata('cremad',  '../datasets/test/cremad/AudioWAV')
-    outputs['data/real_audio_metadata_tess.csv']   = mg.extract_original_metadata('tess',   '../datasets/test/tess/TESS Toronto emotional speech set data')
-    outputs['data/real_audio_metadata_savee.csv']  = mg.extract_original_metadata('savee',  '../datasets/test/savee/ALL')
-    outputs['data/real_audio_metadata_emodb.csv']  = mg.extract_original_metadata('emodb',  '../datasets/test/emodb')
+    # 실제 경로 사용 (config.json 기준)
+    base_path = 'data/datasets/target'
+    for folder in Path(base_path).iterdir():
+        if not folder.is_dir():
+            continue
+        dataset_name = folder.name.lower()
+        files = list(folder.glob('*.wav'))
+        # real/synthetic 구분
+        if dataset_name in ['ravdess', 'cremad', 'tess', 'savee', 'emodb']:
+            df = mg.extract_original_metadata(dataset_name, str(folder))
+            outputs[f"data/metadata/real_audio_metadata_{folder.name}.csv"] = df
+        else:
+            # synthetic: COSYVOICE 네이밍 규칙 적용
+            df = mg.extract_cosyvoice_metadata(str(folder))
+            outputs[f"data/metadata/synthetic_audio_metadata_{folder.name}.csv"] = df
 
-    # 합성
-    outputs['data/synthetic_audio_metadata_CC_en.csv'] = mg.extract_synthetic_metadata('CC-en', '../datasets/test/CC')
-    outputs['data/synthetic_audio_metadata_CC_ko.csv'] = mg.extract_synthetic_metadata('CC-ko', '../datasets/test/CC')
-    outputs['data/synthetic_audio_metadata_CR_en.csv'] = mg.extract_synthetic_metadata('CR-en', '../datasets/test/CR')
-    outputs['data/synthetic_audio_metadata_CR_ko.csv'] = mg.extract_synthetic_metadata('CR-ko', '../datasets/test/CR')
-    outputs['data/synthetic_audio_metadata_SR_en.csv'] = mg.extract_synthetic_metadata('SR-en', '../datasets/test/SR')
-
-    # 저장
-    os.makedirs('data', exist_ok=True)
+    # 저장 경로 변경: data/metadata
+    os.makedirs('data/metadata', exist_ok=True)
     print("\nSaving CSVs:")
     for fp, df in outputs.items():
-        df.to_csv(fp, index=False)
-        print(f" - {fp}: {len(df)} rows")
+        # 파일 경로를 data/metadata로 변경
+        out_fp = os.path.join('data/metadata', os.path.basename(fp))
+        df.to_csv(out_fp, index=False)
+        print(f" - {out_fp}: {len(df)} rows")
 
     print("\nMetadata generation complete!")
